@@ -2,6 +2,8 @@
 
 《最后的神迹 Remastered》的非官方中文离线图鉴，适用于 iPhone 和 iPad。下载后即可查怪物、反查素材、查看装备和职业、规划采集路线、检索支线并收藏条目。查询不需要游戏、存档、账号或网络。
 
+> 图鉴可以独立使用。配套游戏 Mod 适配 Switch 版 **1.0.1**（`v65536`）。**本项目不包含游戏源文件，请自行查找。**
+
 [下载源码 ZIP](https://github.com/Navidiaa/remnant-wiki/archive/refs/heads/main.zip) · [下载未签名 IPA](https://github.com/Navidiaa/remnant-wiki/releases/latest/download/RemnantWiki-unsigned.ipa) · [配套游戏 Mod](https://github.com/Navidiaa/tlr-remastered-mod)
 
 <p align="center">
