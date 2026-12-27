@@ -49,8 +49,9 @@ import XCTest
         let submap = app.buttons["link-map:ETV_0101"].firstMatch
         XCTAssertTrue(submap.waitForExistence(timeout: 8), app.debugDescription)
         submap.tap()
-        let grid = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "点位示意图")).firstMatch
-        XCTAssertTrue(grid.waitForExistence(timeout: 8), app.debugDescription)
+        // The point picker is shared by the grid and user-provided map backgrounds.
+        let picker = app.buttons["map-point-picker"].firstMatch
+        XCTAssertTrue(picker.waitForExistence(timeout: 8), app.debugDescription)
         recordScreen("map")
     }
 

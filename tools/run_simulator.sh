@@ -24,15 +24,26 @@ chosen = max(devices)
 print("使用模拟器", chosen[-2], file=sys.stderr)
 print(chosen[-1])
 ' "${1:-}")"
-xcrun simctl bootstatus "$id" -b
+mkdir -p .build
+log="$PWD/.build/simulator-$action.log"
+echo "正在启动模拟器，构建日志保存在 $log"
+if ! xcrun simctl bootstatus "$id" -b >"$log" 2>&1; then
+    tail -n 20 "$log" >&2
+    exit 1
+fi
 args=(-project RemnantWiki.xcodeproj -scheme RemnantWiki -configuration Debug
     -destination "platform=iOS Simulator,id=$id" -derivedDataPath "$PWD/.build/simulator"
-    -jobs "${JOBS:-2}" -quiet)
+    -jobs "${JOBS:-2}")
+if [[ "$action" == test ]]; then args+=(-parallel-testing-enabled NO); fi
+echo "正在执行 xcodebuild ${action}，首次编译可能需要几分钟。"
+if ! xcodebuild "${args[@]}" "$action" >>"$log" 2>&1; then
+    grep -E 'error:|failed \(' "$log" | tail -n 15 >&2 || true
+    tail -n 15 "$log" >&2
+    exit 1
+fi
 if [[ "$action" == test ]]; then
-    xcodebuild "${args[@]}" -parallel-testing-enabled NO test
     echo "界面测试通过"
 else
-    xcodebuild "${args[@]}" build
     open -a Simulator --args -CurrentDeviceUDID "$id"
     app="$PWD/.build/simulator/Build/Products/Debug-iphonesimulator/RemnantWiki.app"
     identifier="$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$app/Info.plist")"
