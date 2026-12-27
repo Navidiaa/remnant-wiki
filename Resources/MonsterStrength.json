@@ -1,0 +1,9378 @@
+{
+  "monster:0": {
+    "level": 1,
+    "hp": 156
+  },
+  "monster:1": {
+    "level": 1,
+    "hp": 180
+  },
+  "monster:2": {
+    "level": 1,
+    "hp": 113
+  },
+  "monster:3": {
+    "level": 1,
+    "hp": 113
+  },
+  "monster:4": {
+    "level": null,
+    "hp": 113
+  },
+  "monster:5": {
+    "level": 1,
+    "hp": 121
+  },
+  "monster:6": {
+    "level": 1,
+    "hp": 121
+  },
+  "monster:7": {
+    "level": 1,
+    "hp": 399
+  },
+  "monster:8": {
+    "level": null,
+    "hp": 399
+  },
+  "monster:9": {
+    "level": 3,
+    "hp": 7600
+  },
+  "monster:10": {
+    "level": 3,
+    "hp": 3040
+  },
+  "monster:11": {
+    "level": 10,
+    "hp": 7980
+  },
+  "monster:12": {
+    "level": 1,
+    "hp": 91
+  },
+  "monster:13": {
+    "level": 1,
+    "hp": 91
+  },
+  "monster:14": {
+    "level": 1,
+    "hp": 144
+  },
+  "monster:15": {
+    "level": 1,
+    "hp": 144
+  },
+  "monster:16": {
+    "level": 1,
+    "hp": 144
+  },
+  "monster:17": {
+    "level": 1,
+    "hp": 190
+  },
+  "monster:18": {
+    "level": 1,
+    "hp": 190
+  },
+  "monster:19": {
+    "level": 25,
+    "hp": 152
+  },
+  "monster:20": {
+    "level": 25,
+    "hp": 152
+  },
+  "monster:21": {
+    "level": 3,
+    "hp": 2280
+  },
+  "monster:22": {
+    "level": 3,
+    "hp": 4740
+  },
+  "monster:23": {
+    "level": 10,
+    "hp": 8638
+  },
+  "monster:24": {
+    "level": 5,
+    "hp": 209
+  },
+  "monster:25": {
+    "level": 5,
+    "hp": 209
+  },
+  "monster:26": {
+    "level": 5,
+    "hp": 380
+  },
+  "monster:27": {
+    "level": 5,
+    "hp": 380
+  },
+  "monster:28": {
+    "level": 5,
+    "hp": 190
+  },
+  "monster:29": {
+    "level": 5,
+    "hp": 190
+  },
+  "monster:30": {
+    "level": 5,
+    "hp": 1672
+  },
+  "monster:31": {
+    "level": 8,
+    "hp": 3800
+  },
+  "monster:32": {
+    "level": 8,
+    "hp": 7600
+  },
+  "monster:33": {
+    "level": 15,
+    "hp": 14440
+  },
+  "monster:34": {
+    "level": 15,
+    "hp": 12160
+  },
+  "monster:35": {
+    "level": 15,
+    "hp": 16720
+  },
+  "monster:36": {
+    "level": 9,
+    "hp": 133
+  },
+  "monster:37": {
+    "level": 9,
+    "hp": 133
+  },
+  "monster:38": {
+    "level": 9,
+    "hp": 218
+  },
+  "monster:39": {
+    "level": null,
+    "hp": 218
+  },
+  "monster:40": {
+    "level": 9,
+    "hp": 798
+  },
+  "monster:41": {
+    "level": 9,
+    "hp": 798
+  },
+  "monster:42": {
+    "level": 9,
+    "hp": 798
+  },
+  "monster:43": {
+    "level": 9,
+    "hp": 247
+  },
+  "monster:44": {
+    "level": 12,
+    "hp": 4940
+  },
+  "monster:45": {
+    "level": 19,
+    "hp": 16720
+  },
+  "monster:46": {
+    "level": 19,
+    "hp": 7980
+  },
+  "monster:47": {
+    "level": 12,
+    "hp": 4740
+  },
+  "monster:48": {
+    "level": 50,
+    "hp": 133
+  },
+  "monster:49": {
+    "level": 50,
+    "hp": 133
+  },
+  "monster:50": {
+    "level": 50,
+    "hp": 218
+  },
+  "monster:51": {
+    "level": 50,
+    "hp": 218
+  },
+  "monster:52": {
+    "level": 50,
+    "hp": 798
+  },
+  "monster:53": {
+    "level": 53,
+    "hp": 3040
+  },
+  "monster:54": {
+    "level": 60,
+    "hp": 4360
+  },
+  "monster:55": {
+    "level": 11,
+    "hp": 142
+  },
+  "monster:56": {
+    "level": 11,
+    "hp": 142
+  },
+  "monster:57": {
+    "level": 11,
+    "hp": 142
+  },
+  "monster:58": {
+    "level": 11,
+    "hp": 152
+  },
+  "monster:59": {
+    "level": 11,
+    "hp": 152
+  },
+  "monster:60": {
+    "level": 11,
+    "hp": 380
+  },
+  "monster:61": {
+    "level": 11,
+    "hp": 380
+  },
+  "monster:62": {
+    "level": 11,
+    "hp": 190
+  },
+  "monster:63": {
+    "level": 11,
+    "hp": 190
+  },
+  "monster:64": {
+    "level": 25,
+    "hp": 114
+  },
+  "monster:65": {
+    "level": 25,
+    "hp": 114
+  },
+  "monster:66": {
+    "level": 14,
+    "hp": 2660
+  },
+  "monster:67": {
+    "level": 21,
+    "hp": 7600
+  },
+  "monster:68": {
+    "level": 14,
+    "hp": 6460
+  },
+  "monster:69": {
+    "level": 21,
+    "hp": 14440
+  },
+  "monster:70": {
+    "level": 16,
+    "hp": 180
+  },
+  "monster:71": {
+    "level": 16,
+    "hp": 180
+  },
+  "monster:72": {
+    "level": 16,
+    "hp": 180
+  },
+  "monster:73": {
+    "level": 16,
+    "hp": 152
+  },
+  "monster:74": {
+    "level": 16,
+    "hp": 152
+  },
+  "monster:75": {
+    "level": 21,
+    "hp": 798
+  },
+  "monster:76": {
+    "level": 21,
+    "hp": 798
+  },
+  "monster:77": {
+    "level": 16,
+    "hp": 323
+  },
+  "monster:78": {
+    "level": 16,
+    "hp": 323
+  },
+  "monster:79": {
+    "level": 16,
+    "hp": 399
+  },
+  "monster:80": {
+    "level": 16,
+    "hp": 399
+  },
+  "monster:81": {
+    "level": 21,
+    "hp": 1895
+  },
+  "monster:82": {
+    "level": 71,
+    "hp": 1895
+  },
+  "monster:83": {
+    "level": 14,
+    "hp": 3600
+  },
+  "monster:84": {
+    "level": 14,
+    "hp": 7600
+  },
+  "monster:85": {
+    "level": 21,
+    "hp": 4360
+  },
+  "monster:86": {
+    "level": 21,
+    "hp": 4940
+  },
+  "monster:87": {
+    "level": 21,
+    "hp": 22800
+  },
+  "monster:88": {
+    "level": 14,
+    "hp": 6080
+  },
+  "monster:89": {
+    "level": 21,
+    "hp": 2840
+  },
+  "monster:90": {
+    "level": 12,
+    "hp": 380
+  },
+  "monster:91": {
+    "level": 12,
+    "hp": 380
+  },
+  "monster:92": {
+    "level": 12,
+    "hp": 114
+  },
+  "monster:93": {
+    "level": 12,
+    "hp": 114
+  },
+  "monster:94": {
+    "level": 17,
+    "hp": 1895
+  },
+  "monster:95": {
+    "level": 24,
+    "hp": 1895
+  },
+  "monster:96": {
+    "level": 17,
+    "hp": 1672
+  },
+  "monster:97": {
+    "level": 15,
+    "hp": 7980
+  },
+  "monster:98": {
+    "level": 15,
+    "hp": 7980
+  },
+  "monster:99": {
+    "level": 15,
+    "hp": 6080
+  },
+  "monster:100": {
+    "level": 22,
+    "hp": 7600
+  },
+  "monster:101": {
+    "level": 36,
+    "hp": 188
+  },
+  "monster:102": {
+    "level": 36,
+    "hp": 188
+  },
+  "monster:103": {
+    "level": 24,
+    "hp": 167
+  },
+  "monster:104": {
+    "level": 24,
+    "hp": 167
+  },
+  "monster:105": {
+    "level": 36,
+    "hp": 261
+  },
+  "monster:106": {
+    "level": 36,
+    "hp": 261
+  },
+  "monster:107": {
+    "level": 36,
+    "hp": 261
+  },
+  "monster:108": {
+    "level": 24,
+    "hp": 167
+  },
+  "monster:109": {
+    "level": 24,
+    "hp": 167
+  },
+  "monster:110": {
+    "level": 41,
+    "hp": 798
+  },
+  "monster:111": {
+    "level": 41,
+    "hp": 798
+  },
+  "monster:112": {
+    "level": 41,
+    "hp": 798
+  },
+  "monster:113": {
+    "level": 41,
+    "hp": 798
+  },
+  "monster:114": {
+    "level": 36,
+    "hp": 240
+  },
+  "monster:115": {
+    "level": 36,
+    "hp": 240
+  },
+  "monster:116": {
+    "level": 29,
+    "hp": 698
+  },
+  "monster:117": {
+    "level": 29,
+    "hp": 3420
+  },
+  "monster:118": {
+    "level": 29,
+    "hp": 6460
+  },
+  "monster:119": {
+    "level": 37,
+    "hp": 6080
+  },
+  "monster:120": {
+    "level": 37,
+    "hp": 8638
+  },
+  "monster:121": {
+    "level": 32,
+    "hp": 14440
+  },
+  "monster:122": {
+    "level": 15,
+    "hp": 3040
+  },
+  "monster:123": {
+    "level": 15,
+    "hp": 5700
+  },
+  "monster:124": {
+    "level": 22,
+    "hp": 3800
+  },
+  "monster:125": {
+    "level": 22,
+    "hp": 7980
+  },
+  "monster:126": {
+    "level": 14,
+    "hp": 198
+  },
+  "monster:127": {
+    "level": 14,
+    "hp": 198
+  },
+  "monster:128": {
+    "level": 14,
+    "hp": 198
+  },
+  "monster:129": {
+    "level": 14,
+    "hp": 418
+  },
+  "monster:130": {
+    "level": 14,
+    "hp": 418
+  },
+  "monster:131": {
+    "level": 19,
+    "hp": 627
+  },
+  "monster:132": {
+    "level": 19,
+    "hp": 627
+  },
+  "monster:133": {
+    "level": 19,
+    "hp": 1672
+  },
+  "monster:134": {
+    "level": 19,
+    "hp": 6270
+  },
+  "monster:135": {
+    "level": 17,
+    "hp": 2660
+  },
+  "monster:136": {
+    "level": 17,
+    "hp": 4180
+  },
+  "monster:137": {
+    "level": 24,
+    "hp": 4360
+  },
+  "monster:138": {
+    "level": 24,
+    "hp": 3800
+  },
+  "monster:139": {
+    "level": 16,
+    "hp": 167
+  },
+  "monster:140": {
+    "level": 16,
+    "hp": 167
+  },
+  "monster:141": {
+    "level": 16,
+    "hp": 209
+  },
+  "monster:142": {
+    "level": 16,
+    "hp": 209
+  },
+  "monster:143": {
+    "level": 16,
+    "hp": 418
+  },
+  "monster:144": {
+    "level": 16,
+    "hp": 418
+  },
+  "monster:145": {
+    "level": 16,
+    "hp": 209
+  },
+  "monster:146": {
+    "level": 16,
+    "hp": 209
+  },
+  "monster:147": {
+    "level": 21,
+    "hp": 627
+  },
+  "monster:148": {
+    "level": 21,
+    "hp": 627
+  },
+  "monster:149": {
+    "level": 16,
+    "hp": 438
+  },
+  "monster:150": {
+    "level": 16,
+    "hp": 438
+  },
+  "monster:151": {
+    "level": 19,
+    "hp": 14440
+  },
+  "monster:152": {
+    "level": 19,
+    "hp": 9496
+  },
+  "monster:153": {
+    "level": 26,
+    "hp": 10336
+  },
+  "monster:154": {
+    "level": 26,
+    "hp": 11400
+  },
+  "monster:155": {
+    "level": 20,
+    "hp": 146
+  },
+  "monster:156": {
+    "level": 20,
+    "hp": 146
+  },
+  "monster:157": {
+    "level": 20,
+    "hp": 125
+  },
+  "monster:158": {
+    "level": 20,
+    "hp": 125
+  },
+  "monster:159": {
+    "level": 20,
+    "hp": 229
+  },
+  "monster:160": {
+    "level": 20,
+    "hp": 229
+  },
+  "monster:161": {
+    "level": 20,
+    "hp": 1246
+  },
+  "monster:162": {
+    "level": 20,
+    "hp": 1246
+  },
+  "monster:163": {
+    "level": 20,
+    "hp": 198
+  },
+  "monster:164": {
+    "level": 20,
+    "hp": 198
+  },
+  "monster:165": {
+    "level": 20,
+    "hp": 198
+  },
+  "monster:166": {
+    "level": 25,
+    "hp": 1895
+  },
+  "monster:167": {
+    "level": 35,
+    "hp": 1895
+  },
+  "monster:168": {
+    "level": 20,
+    "hp": 198
+  },
+  "monster:169": {
+    "level": 20,
+    "hp": 198
+  },
+  "monster:170": {
+    "level": 20,
+    "hp": 198
+  },
+  "monster:171": {
+    "level": 25,
+    "hp": 1672
+  },
+  "monster:172": {
+    "level": 20,
+    "hp": 240
+  },
+  "monster:173": {
+    "level": 20,
+    "hp": 240
+  },
+  "monster:174": {
+    "level": 20,
+    "hp": 648
+  },
+  "monster:175": {
+    "level": 20,
+    "hp": 648
+  },
+  "monster:176": {
+    "level": 19,
+    "hp": 2280
+  },
+  "monster:177": {
+    "level": 26,
+    "hp": 11400
+  },
+  "monster:178": {
+    "level": 19,
+    "hp": 2660
+  },
+  "monster:179": {
+    "level": 26,
+    "hp": 3800
+  },
+  "monster:180": {
+    "level": 26,
+    "hp": 14440
+  },
+  "monster:181": {
+    "level": 26,
+    "hp": 12160
+  },
+  "monster:182": {
+    "level": 19,
+    "hp": 4940
+  },
+  "monster:183": {
+    "level": 26,
+    "hp": 4360
+  },
+  "monster:184": {
+    "level": 26,
+    "hp": 7600
+  },
+  "monster:185": {
+    "level": 18,
+    "hp": 1246
+  },
+  "monster:186": {
+    "level": 18,
+    "hp": 1246
+  },
+  "monster:187": {
+    "level": 18,
+    "hp": 198
+  },
+  "monster:188": {
+    "level": 18,
+    "hp": 198
+  },
+  "monster:189": {
+    "level": 18,
+    "hp": 198
+  },
+  "monster:190": {
+    "level": 18,
+    "hp": 229
+  },
+  "monster:191": {
+    "level": 18,
+    "hp": 229
+  },
+  "monster:192": {
+    "level": 23,
+    "hp": 6270
+  },
+  "monster:193": {
+    "level": 20,
+    "hp": 2840
+  },
+  "monster:194": {
+    "level": 27,
+    "hp": 7980
+  },
+  "monster:195": {
+    "level": 20,
+    "hp": 7600
+  },
+  "monster:196": {
+    "level": 20,
+    "hp": 10336
+  },
+  "monster:197": {
+    "level": 20,
+    "hp": 14440
+  },
+  "monster:198": {
+    "level": 20,
+    "hp": 9496
+  },
+  "monster:199": {
+    "level": 20,
+    "hp": 15960
+  },
+  "monster:200": {
+    "level": 27,
+    "hp": 3040
+  },
+  "monster:201": {
+    "level": 27,
+    "hp": 2280
+  },
+  "monster:202": {
+    "level": 27,
+    "hp": 16720
+  },
+  "monster:203": {
+    "level": 27,
+    "hp": 22800
+  },
+  "monster:204": {
+    "level": 22,
+    "hp": 167
+  },
+  "monster:205": {
+    "level": 22,
+    "hp": 167
+  },
+  "monster:206": {
+    "level": 22,
+    "hp": 798
+  },
+  "monster:207": {
+    "level": 27,
+    "hp": 698
+  },
+  "monster:208": {
+    "level": 27,
+    "hp": 2992
+  },
+  "monster:209": {
+    "level": 27,
+    "hp": 1672
+  },
+  "monster:210": {
+    "level": 22,
+    "hp": 438
+  },
+  "monster:211": {
+    "level": 22,
+    "hp": 438
+  },
+  "monster:212": {
+    "level": 21,
+    "hp": 2660
+  },
+  "monster:213": {
+    "level": 21,
+    "hp": 11400
+  },
+  "monster:214": {
+    "level": 28,
+    "hp": 4740
+  },
+  "monster:215": {
+    "level": 28,
+    "hp": 3800
+  },
+  "monster:216": {
+    "level": 28,
+    "hp": 22800
+  },
+  "monster:217": {
+    "level": 21,
+    "hp": 6460
+  },
+  "monster:218": {
+    "level": 21,
+    "hp": 7980
+  },
+  "monster:219": {
+    "level": 28,
+    "hp": 4940
+  },
+  "monster:220": {
+    "level": 28,
+    "hp": 13300
+  },
+  "monster:221": {
+    "level": 22,
+    "hp": 188
+  },
+  "monster:222": {
+    "level": 22,
+    "hp": 188
+  },
+  "monster:223": {
+    "level": 22,
+    "hp": 229
+  },
+  "monster:224": {
+    "level": 22,
+    "hp": 229
+  },
+  "monster:225": {
+    "level": 22,
+    "hp": 648
+  },
+  "monster:226": {
+    "level": 22,
+    "hp": 648
+  },
+  "monster:227": {
+    "level": 22,
+    "hp": 355
+  },
+  "monster:228": {
+    "level": 22,
+    "hp": 355
+  },
+  "monster:229": {
+    "level": 22,
+    "hp": 2840
+  },
+  "monster:230": {
+    "level": 22,
+    "hp": 2280
+  },
+  "monster:231": {
+    "level": 29,
+    "hp": 11400
+  },
+  "monster:232": {
+    "level": 29,
+    "hp": 4740
+  },
+  "monster:233": {
+    "level": 29,
+    "hp": 6460
+  },
+  "monster:234": {
+    "level": 29,
+    "hp": 12160
+  },
+  "monster:235": {
+    "level": 24,
+    "hp": 125
+  },
+  "monster:236": {
+    "level": 24,
+    "hp": 125
+  },
+  "monster:237": {
+    "level": 24,
+    "hp": 198
+  },
+  "monster:238": {
+    "level": 24,
+    "hp": 198
+  },
+  "monster:239": {
+    "level": 24,
+    "hp": 198
+  },
+  "monster:240": {
+    "level": 24,
+    "hp": 438
+  },
+  "monster:241": {
+    "level": 24,
+    "hp": 438
+  },
+  "monster:242": {
+    "level": 24,
+    "hp": 418
+  },
+  "monster:243": {
+    "level": 24,
+    "hp": 418
+  },
+  "monster:244": {
+    "level": 23,
+    "hp": 3420
+  },
+  "monster:245": {
+    "level": 23,
+    "hp": 7980
+  },
+  "monster:246": {
+    "level": 30,
+    "hp": 4180
+  },
+  "monster:247": {
+    "level": 23,
+    "hp": 3040
+  },
+  "monster:248": {
+    "level": 24,
+    "hp": 125
+  },
+  "monster:249": {
+    "level": 24,
+    "hp": 125
+  },
+  "monster:250": {
+    "level": 24,
+    "hp": 198
+  },
+  "monster:251": {
+    "level": 24,
+    "hp": 198
+  },
+  "monster:252": {
+    "level": 24,
+    "hp": 198
+  },
+  "monster:253": {
+    "level": 24,
+    "hp": 418
+  },
+  "monster:254": {
+    "level": 24,
+    "hp": 418
+  },
+  "monster:255": {
+    "level": 29,
+    "hp": 798
+  },
+  "monster:256": {
+    "level": 29,
+    "hp": 798
+  },
+  "monster:257": {
+    "level": 23,
+    "hp": 10336
+  },
+  "monster:258": {
+    "level": 23,
+    "hp": 3600
+  },
+  "monster:259": {
+    "level": 30,
+    "hp": 6080
+  },
+  "monster:260": {
+    "level": 22,
+    "hp": 313
+  },
+  "monster:261": {
+    "level": 22,
+    "hp": 167
+  },
+  "monster:262": {
+    "level": 22,
+    "hp": 167
+  },
+  "monster:263": {
+    "level": 22,
+    "hp": 438
+  },
+  "monster:264": {
+    "level": 22,
+    "hp": 438
+  },
+  "monster:265": {
+    "level": 22,
+    "hp": 438
+  },
+  "monster:266": {
+    "level": 22,
+    "hp": 438
+  },
+  "monster:267": {
+    "level": 22,
+    "hp": 1246
+  },
+  "monster:268": {
+    "level": 22,
+    "hp": 1246
+  },
+  "monster:269": {
+    "level": 22,
+    "hp": 261
+  },
+  "monster:270": {
+    "level": 22,
+    "hp": 261
+  },
+  "monster:271": {
+    "level": 22,
+    "hp": 261
+  },
+  "monster:272": {
+    "level": 25,
+    "hp": 3040
+  },
+  "monster:273": {
+    "level": 25,
+    "hp": 7980
+  },
+  "monster:274": {
+    "level": 25,
+    "hp": 7600
+  },
+  "monster:275": {
+    "level": 32,
+    "hp": 3600
+  },
+  "monster:276": {
+    "level": 32,
+    "hp": 13300
+  },
+  "monster:277": {
+    "level": 12,
+    "hp": 240
+  },
+  "monster:278": {
+    "level": 12,
+    "hp": 240
+  },
+  "monster:279": {
+    "level": 12,
+    "hp": 167
+  },
+  "monster:280": {
+    "level": 12,
+    "hp": 167
+  },
+  "monster:281": {
+    "level": 12,
+    "hp": 627
+  },
+  "monster:282": {
+    "level": 12,
+    "hp": 627
+  },
+  "monster:283": {
+    "level": 12,
+    "hp": 438
+  },
+  "monster:284": {
+    "level": 12,
+    "hp": 438
+  },
+  "monster:285": {
+    "level": 24,
+    "hp": 11400
+  },
+  "monster:286": {
+    "level": null,
+    "hp": 11400
+  },
+  "monster:287": {
+    "level": 27,
+    "hp": 2840
+  },
+  "monster:288": {
+    "level": 34,
+    "hp": 9496
+  },
+  "monster:289": {
+    "level": 27,
+    "hp": 3800
+  },
+  "monster:290": {
+    "level": 27,
+    "hp": 4740
+  },
+  "monster:291": {
+    "level": 34,
+    "hp": 3040
+  },
+  "monster:292": {
+    "level": 60,
+    "hp": 240
+  },
+  "monster:293": {
+    "level": 60,
+    "hp": 240
+  },
+  "monster:294": {
+    "level": 60,
+    "hp": 798
+  },
+  "monster:295": {
+    "level": 65,
+    "hp": 627
+  },
+  "monster:296": {
+    "level": 65,
+    "hp": 627
+  },
+  "monster:297": {
+    "level": 65,
+    "hp": 7600
+  },
+  "monster:298": {
+    "level": 30,
+    "hp": 418
+  },
+  "monster:299": {
+    "level": 30,
+    "hp": 418
+  },
+  "monster:300": {
+    "level": 30,
+    "hp": 229
+  },
+  "monster:301": {
+    "level": 30,
+    "hp": 229
+  },
+  "monster:302": {
+    "level": 30,
+    "hp": 209
+  },
+  "monster:303": {
+    "level": 30,
+    "hp": 209
+  },
+  "monster:304": {
+    "level": 35,
+    "hp": 627
+  },
+  "monster:305": {
+    "level": 35,
+    "hp": 627
+  },
+  "monster:306": {
+    "level": 28,
+    "hp": 7600
+  },
+  "monster:307": {
+    "level": 28,
+    "hp": 11400
+  },
+  "monster:308": {
+    "level": 35,
+    "hp": 4180
+  },
+  "monster:309": {
+    "level": 31,
+    "hp": 418
+  },
+  "monster:310": {
+    "level": 31,
+    "hp": 418
+  },
+  "monster:311": {
+    "level": 31,
+    "hp": 355
+  },
+  "monster:312": {
+    "level": 31,
+    "hp": 355
+  },
+  "monster:313": {
+    "level": 36,
+    "hp": 627
+  },
+  "monster:314": {
+    "level": 36,
+    "hp": 627
+  },
+  "monster:315": {
+    "level": 36,
+    "hp": 2992
+  },
+  "monster:316": {
+    "level": 29,
+    "hp": 12160
+  },
+  "monster:317": {
+    "level": 36,
+    "hp": 3800
+  },
+  "monster:318": {
+    "level": 30,
+    "hp": 2280
+  },
+  "monster:319": {
+    "level": 36,
+    "hp": 2280
+  },
+  "monster:320": {
+    "level": 30,
+    "hp": 418
+  },
+  "monster:321": {
+    "level": 30,
+    "hp": 418
+  },
+  "monster:322": {
+    "level": 35,
+    "hp": 798
+  },
+  "monster:323": {
+    "level": 35,
+    "hp": 798
+  },
+  "monster:324": {
+    "level": 35,
+    "hp": 1672
+  },
+  "monster:325": {
+    "level": 35,
+    "hp": 11400
+  },
+  "monster:326": {
+    "level": 47,
+    "hp": 11400
+  },
+  "monster:327": {
+    "level": 35,
+    "hp": 2992
+  },
+  "monster:328": {
+    "level": 30,
+    "hp": 7600
+  },
+  "monster:329": {
+    "level": 30,
+    "hp": 6080
+  },
+  "monster:330": {
+    "level": 38,
+    "hp": 6270
+  },
+  "monster:331": {
+    "level": 33,
+    "hp": 198
+  },
+  "monster:332": {
+    "level": 33,
+    "hp": 198
+  },
+  "monster:333": {
+    "level": 33,
+    "hp": 198
+  },
+  "monster:334": {
+    "level": 38,
+    "hp": 11400
+  },
+  "monster:335": {
+    "level": 38,
+    "hp": 11400
+  },
+  "monster:336": {
+    "level": 33,
+    "hp": 1246
+  },
+  "monster:337": {
+    "level": 33,
+    "hp": 1246
+  },
+  "monster:338": {
+    "level": 34,
+    "hp": 261
+  },
+  "monster:339": {
+    "level": 34,
+    "hp": 261
+  },
+  "monster:340": {
+    "level": 34,
+    "hp": 261
+  },
+  "monster:341": {
+    "level": 34,
+    "hp": 229
+  },
+  "monster:342": {
+    "level": 34,
+    "hp": 229
+  },
+  "monster:343": {
+    "level": 34,
+    "hp": 438
+  },
+  "monster:344": {
+    "level": 34,
+    "hp": 438
+  },
+  "monster:345": {
+    "level": 34,
+    "hp": 648
+  },
+  "monster:346": {
+    "level": 34,
+    "hp": 648
+  },
+  "monster:347": {
+    "level": 39,
+    "hp": 6270
+  },
+  "monster:348": {
+    "level": 30,
+    "hp": 7980
+  },
+  "monster:349": {
+    "level": 30,
+    "hp": 7600
+  },
+  "monster:350": {
+    "level": 30,
+    "hp": 5700
+  },
+  "monster:351": {
+    "level": 30,
+    "hp": 3420
+  },
+  "monster:352": {
+    "level": 37,
+    "hp": 3600
+  },
+  "monster:353": {
+    "level": 28,
+    "hp": 125
+  },
+  "monster:354": {
+    "level": 28,
+    "hp": 125
+  },
+  "monster:355": {
+    "level": 28,
+    "hp": 209
+  },
+  "monster:356": {
+    "level": 28,
+    "hp": 209
+  },
+  "monster:357": {
+    "level": 33,
+    "hp": 11400
+  },
+  "monster:358": {
+    "level": 40,
+    "hp": 11400
+  },
+  "monster:359": {
+    "level": 28,
+    "hp": 438
+  },
+  "monster:360": {
+    "level": 28,
+    "hp": 438
+  },
+  "monster:361": {
+    "level": 31,
+    "hp": 3800
+  },
+  "monster:362": {
+    "level": 31,
+    "hp": 7600
+  },
+  "monster:363": {
+    "level": 38,
+    "hp": 3420
+  },
+  "monster:364": {
+    "level": 38,
+    "hp": 4740
+  },
+  "monster:365": {
+    "level": 30,
+    "hp": 146
+  },
+  "monster:366": {
+    "level": 30,
+    "hp": 146
+  },
+  "monster:367": {
+    "level": 30,
+    "hp": 125
+  },
+  "monster:368": {
+    "level": 30,
+    "hp": 125
+  },
+  "monster:369": {
+    "level": 30,
+    "hp": 798
+  },
+  "monster:370": {
+    "level": 30,
+    "hp": 229
+  },
+  "monster:371": {
+    "level": 30,
+    "hp": 229
+  },
+  "monster:372": {
+    "level": 35,
+    "hp": 627
+  },
+  "monster:373": {
+    "level": 35,
+    "hp": 627
+  },
+  "monster:374": {
+    "level": 30,
+    "hp": 271
+  },
+  "monster:375": {
+    "level": 39,
+    "hp": 4360
+  },
+  "monster:376": {
+    "level": 39,
+    "hp": 16720
+  },
+  "monster:377": {
+    "level": 32,
+    "hp": 4940
+  },
+  "monster:378": {
+    "level": 39,
+    "hp": 2840
+  },
+  "monster:379": {
+    "level": 32,
+    "hp": 198
+  },
+  "monster:380": {
+    "level": 32,
+    "hp": 198
+  },
+  "monster:381": {
+    "level": 32,
+    "hp": 198
+  },
+  "monster:382": {
+    "level": 32,
+    "hp": 209
+  },
+  "monster:383": {
+    "level": 32,
+    "hp": 209
+  },
+  "monster:384": {
+    "level": 32,
+    "hp": 418
+  },
+  "monster:385": {
+    "level": 32,
+    "hp": 418
+  },
+  "monster:386": {
+    "level": 32,
+    "hp": 229
+  },
+  "monster:387": {
+    "level": 32,
+    "hp": 229
+  },
+  "monster:388": {
+    "level": 37,
+    "hp": 1672
+  },
+  "monster:389": {
+    "level": 33,
+    "hp": 7600
+  },
+  "monster:390": {
+    "level": 33,
+    "hp": 7980
+  },
+  "monster:391": {
+    "level": 40,
+    "hp": 4360
+  },
+  "monster:392": {
+    "level": 34,
+    "hp": 355
+  },
+  "monster:393": {
+    "level": 34,
+    "hp": 355
+  },
+  "monster:394": {
+    "level": 34,
+    "hp": 261
+  },
+  "monster:395": {
+    "level": 34,
+    "hp": 261
+  },
+  "monster:396": {
+    "level": 34,
+    "hp": 261
+  },
+  "monster:397": {
+    "level": 34,
+    "hp": 648
+  },
+  "monster:398": {
+    "level": 34,
+    "hp": 648
+  },
+  "monster:399": {
+    "level": 39,
+    "hp": 2992
+  },
+  "monster:400": {
+    "level": 39,
+    "hp": 11400
+  },
+  "monster:401": {
+    "level": null,
+    "hp": 11400
+  },
+  "monster:402": {
+    "level": 34,
+    "hp": 3420
+  },
+  "monster:403": {
+    "level": 34,
+    "hp": 7600
+  },
+  "monster:404": {
+    "level": 41,
+    "hp": 4740
+  },
+  "monster:405": {
+    "level": 41,
+    "hp": 11400
+  },
+  "monster:406": {
+    "level": 41,
+    "hp": 12160
+  },
+  "monster:407": {
+    "level": 32,
+    "hp": 313
+  },
+  "monster:408": {
+    "level": 32,
+    "hp": 156
+  },
+  "monster:409": {
+    "level": 32,
+    "hp": 156
+  },
+  "monster:410": {
+    "level": 32,
+    "hp": 156
+  },
+  "monster:411": {
+    "level": 32,
+    "hp": 261
+  },
+  "monster:412": {
+    "level": 32,
+    "hp": 261
+  },
+  "monster:413": {
+    "level": 32,
+    "hp": 261
+  },
+  "monster:414": {
+    "level": 32,
+    "hp": 438
+  },
+  "monster:415": {
+    "level": 32,
+    "hp": 438
+  },
+  "monster:416": {
+    "level": 32,
+    "hp": 1246
+  },
+  "monster:417": {
+    "level": 32,
+    "hp": 1246
+  },
+  "monster:418": {
+    "level": 35,
+    "hp": 4940
+  },
+  "monster:419": {
+    "level": 42,
+    "hp": 5700
+  },
+  "monster:420": {
+    "level": 42,
+    "hp": 10336
+  },
+  "monster:421": {
+    "level": 35,
+    "hp": 9496
+  },
+  "monster:422": {
+    "level": 42,
+    "hp": 15960
+  },
+  "monster:423": {
+    "level": 33,
+    "hp": 167
+  },
+  "monster:424": {
+    "level": 33,
+    "hp": 167
+  },
+  "monster:425": {
+    "level": 33,
+    "hp": 209
+  },
+  "monster:426": {
+    "level": 33,
+    "hp": 209
+  },
+  "monster:427": {
+    "level": 33,
+    "hp": 209
+  },
+  "monster:428": {
+    "level": 33,
+    "hp": 209
+  },
+  "monster:429": {
+    "level": 33,
+    "hp": 209
+  },
+  "monster:430": {
+    "level": 33,
+    "hp": 209
+  },
+  "monster:431": {
+    "level": 33,
+    "hp": 418
+  },
+  "monster:432": {
+    "level": 33,
+    "hp": 418
+  },
+  "monster:433": {
+    "level": 33,
+    "hp": 271
+  },
+  "monster:434": {
+    "level": 33,
+    "hp": 438
+  },
+  "monster:435": {
+    "level": 33,
+    "hp": 438
+  },
+  "monster:436": {
+    "level": 33,
+    "hp": 240
+  },
+  "monster:437": {
+    "level": 33,
+    "hp": 240
+  },
+  "monster:438": {
+    "level": 36,
+    "hp": 7600
+  },
+  "monster:439": {
+    "level": 36,
+    "hp": 7600
+  },
+  "monster:440": {
+    "level": 36,
+    "hp": 3040
+  },
+  "monster:441": {
+    "level": 43,
+    "hp": 15960
+  },
+  "monster:442": {
+    "level": 33,
+    "hp": 125
+  },
+  "monster:443": {
+    "level": 33,
+    "hp": 125
+  },
+  "monster:444": {
+    "level": 33,
+    "hp": 261
+  },
+  "monster:445": {
+    "level": 33,
+    "hp": 261
+  },
+  "monster:446": {
+    "level": 33,
+    "hp": 261
+  },
+  "monster:447": {
+    "level": 33,
+    "hp": 438
+  },
+  "monster:448": {
+    "level": 33,
+    "hp": 438
+  },
+  "monster:449": {
+    "level": 36,
+    "hp": 7980
+  },
+  "monster:450": {
+    "level": 36,
+    "hp": 3040
+  },
+  "monster:451": {
+    "level": 43,
+    "hp": 4940
+  },
+  "monster:452": {
+    "level": 43,
+    "hp": 12160
+  },
+  "monster:453": {
+    "level": 43,
+    "hp": 7980
+  },
+  "monster:454": {
+    "level": 34,
+    "hp": 146
+  },
+  "monster:455": {
+    "level": 34,
+    "hp": 146
+  },
+  "monster:456": {
+    "level": 34,
+    "hp": 418
+  },
+  "monster:457": {
+    "level": 34,
+    "hp": 418
+  },
+  "monster:458": {
+    "level": 34,
+    "hp": 240
+  },
+  "monster:459": {
+    "level": 34,
+    "hp": 240
+  },
+  "monster:460": {
+    "level": 34,
+    "hp": 798
+  },
+  "monster:461": {
+    "level": 39,
+    "hp": 627
+  },
+  "monster:462": {
+    "level": 39,
+    "hp": 627
+  },
+  "monster:463": {
+    "level": 39,
+    "hp": 11400
+  },
+  "monster:464": {
+    "level": 77,
+    "hp": 11400
+  },
+  "monster:465": {
+    "level": 34,
+    "hp": 1246
+  },
+  "monster:466": {
+    "level": 34,
+    "hp": 1246
+  },
+  "monster:467": {
+    "level": 37,
+    "hp": 10336
+  },
+  "monster:468": {
+    "level": 37,
+    "hp": 9496
+  },
+  "monster:469": {
+    "level": 37,
+    "hp": 15960
+  },
+  "monster:470": {
+    "level": 44,
+    "hp": 2660
+  },
+  "monster:471": {
+    "level": 14,
+    "hp": 167
+  },
+  "monster:472": {
+    "level": 14,
+    "hp": 167
+  },
+  "monster:473": {
+    "level": 36,
+    "hp": 355
+  },
+  "monster:474": {
+    "level": 36,
+    "hp": 355
+  },
+  "monster:475": {
+    "level": 41,
+    "hp": 1672
+  },
+  "monster:476": {
+    "level": 37,
+    "hp": 25800
+  },
+  "monster:477": {
+    "level": 38,
+    "hp": 156
+  },
+  "monster:478": {
+    "level": 38,
+    "hp": 156
+  },
+  "monster:479": {
+    "level": 38,
+    "hp": 156
+  },
+  "monster:480": {
+    "level": 43,
+    "hp": 627
+  },
+  "monster:481": {
+    "level": 43,
+    "hp": 627
+  },
+  "monster:482": {
+    "level": 38,
+    "hp": 1246
+  },
+  "monster:483": {
+    "level": 38,
+    "hp": 1246
+  },
+  "monster:484": {
+    "level": 43,
+    "hp": 1895
+  },
+  "monster:485": {
+    "level": 43,
+    "hp": 1895
+  },
+  "monster:486": {
+    "level": 36,
+    "hp": 10336
+  },
+  "monster:487": {
+    "level": 36,
+    "hp": 7600
+  },
+  "monster:488": {
+    "level": 43,
+    "hp": 22800
+  },
+  "monster:489": {
+    "level": 38,
+    "hp": 188
+  },
+  "monster:490": {
+    "level": 38,
+    "hp": 188
+  },
+  "monster:491": {
+    "level": 43,
+    "hp": 698
+  },
+  "monster:492": {
+    "level": 38,
+    "hp": 648
+  },
+  "monster:493": {
+    "level": 38,
+    "hp": 648
+  },
+  "monster:494": {
+    "level": 38,
+    "hp": 355
+  },
+  "monster:495": {
+    "level": 38,
+    "hp": 355
+  },
+  "monster:496": {
+    "level": 38,
+    "hp": 167
+  },
+  "monster:497": {
+    "level": 38,
+    "hp": 167
+  },
+  "monster:498": {
+    "level": 41,
+    "hp": 2840
+  },
+  "monster:499": {
+    "level": 41,
+    "hp": 3420
+  },
+  "monster:500": {
+    "level": 48,
+    "hp": 4740
+  },
+  "monster:501": {
+    "level": 50,
+    "hp": 356
+  },
+  "monster:502": {
+    "level": 50,
+    "hp": 356
+  },
+  "monster:503": {
+    "level": 50,
+    "hp": 356
+  },
+  "monster:504": {
+    "level": 50,
+    "hp": 798
+  },
+  "monster:505": {
+    "level": 55,
+    "hp": 6270
+  },
+  "monster:506": {
+    "level": 50,
+    "hp": 370
+  },
+  "monster:507": {
+    "level": 44,
+    "hp": 2280
+  },
+  "monster:508": {
+    "level": 44,
+    "hp": 3040
+  },
+  "monster:509": {
+    "level": 51,
+    "hp": 8638
+  },
+  "monster:510": {
+    "level": 51,
+    "hp": 16720
+  },
+  "monster:511": {
+    "level": 52,
+    "hp": 313
+  },
+  "monster:512": {
+    "level": 52,
+    "hp": 313
+  },
+  "monster:513": {
+    "level": 52,
+    "hp": 327
+  },
+  "monster:514": {
+    "level": 52,
+    "hp": 327
+  },
+  "monster:515": {
+    "level": 52,
+    "hp": 570
+  },
+  "monster:516": {
+    "level": 52,
+    "hp": 570
+  },
+  "monster:517": {
+    "level": 52,
+    "hp": 484
+  },
+  "monster:518": {
+    "level": 52,
+    "hp": 484
+  },
+  "monster:519": {
+    "level": 44,
+    "hp": 3600
+  },
+  "monster:520": {
+    "level": 51,
+    "hp": 4180
+  },
+  "monster:521": {
+    "level": 51,
+    "hp": 6080
+  },
+  "monster:522": {
+    "level": 53,
+    "hp": 228
+  },
+  "monster:523": {
+    "level": 53,
+    "hp": 228
+  },
+  "monster:524": {
+    "level": 53,
+    "hp": 356
+  },
+  "monster:525": {
+    "level": 53,
+    "hp": 356
+  },
+  "monster:526": {
+    "level": 53,
+    "hp": 356
+  },
+  "monster:527": {
+    "level": 53,
+    "hp": 598
+  },
+  "monster:528": {
+    "level": 53,
+    "hp": 598
+  },
+  "monster:529": {
+    "level": 53,
+    "hp": 570
+  },
+  "monster:530": {
+    "level": 53,
+    "hp": 570
+  },
+  "monster:531": {
+    "level": 58,
+    "hp": 1672
+  },
+  "monster:532": {
+    "level": 44,
+    "hp": 6460
+  },
+  "monster:533": {
+    "level": 51,
+    "hp": 8638
+  },
+  "monster:534": {
+    "level": 54,
+    "hp": 256
+  },
+  "monster:535": {
+    "level": 54,
+    "hp": 256
+  },
+  "monster:536": {
+    "level": 54,
+    "hp": 679
+  },
+  "monster:537": {
+    "level": 54,
+    "hp": 679
+  },
+  "monster:538": {
+    "level": 54,
+    "hp": 427
+  },
+  "monster:539": {
+    "level": 59,
+    "hp": 6270
+  },
+  "monster:540": {
+    "level": 45,
+    "hp": 6460
+  },
+  "monster:541": {
+    "level": 52,
+    "hp": 5700
+  },
+  "monster:542": {
+    "level": 58,
+    "hp": 213
+  },
+  "monster:543": {
+    "level": 58,
+    "hp": 213
+  },
+  "monster:544": {
+    "level": 58,
+    "hp": 213
+  },
+  "monster:545": {
+    "level": 58,
+    "hp": 327
+  },
+  "monster:546": {
+    "level": 58,
+    "hp": 327
+  },
+  "monster:547": {
+    "level": 58,
+    "hp": 228
+  },
+  "monster:548": {
+    "level": 58,
+    "hp": 228
+  },
+  "monster:549": {
+    "level": 63,
+    "hp": 731
+  },
+  "monster:550": {
+    "level": 63,
+    "hp": 1895
+  },
+  "monster:551": {
+    "level": 63,
+    "hp": 1895
+  },
+  "monster:552": {
+    "level": 63,
+    "hp": 2992
+  },
+  "monster:553": {
+    "level": 58,
+    "hp": 1246
+  },
+  "monster:554": {
+    "level": 58,
+    "hp": 1246
+  },
+  "monster:555": {
+    "level": 58,
+    "hp": 598
+  },
+  "monster:556": {
+    "level": 58,
+    "hp": 598
+  },
+  "monster:557": {
+    "level": 46,
+    "hp": 2660
+  },
+  "monster:558": {
+    "level": 53,
+    "hp": 9496
+  },
+  "monster:559": {
+    "level": 46,
+    "hp": 2840
+  },
+  "monster:560": {
+    "level": 46,
+    "hp": 11400
+  },
+  "monster:561": {
+    "level": 53,
+    "hp": 4180
+  },
+  "monster:562": {
+    "level": 53,
+    "hp": 7980
+  },
+  "monster:563": {
+    "level": 53,
+    "hp": 14440
+  },
+  "monster:564": {
+    "level": 52,
+    "hp": 171
+  },
+  "monster:565": {
+    "level": 52,
+    "hp": 171
+  },
+  "monster:566": {
+    "level": 52,
+    "hp": 270
+  },
+  "monster:567": {
+    "level": 52,
+    "hp": 270
+  },
+  "monster:568": {
+    "level": 52,
+    "hp": 270
+  },
+  "monster:569": {
+    "level": 52,
+    "hp": 1246
+  },
+  "monster:570": {
+    "level": 52,
+    "hp": 1246
+  },
+  "monster:571": {
+    "level": 54,
+    "hp": 199
+  },
+  "monster:572": {
+    "level": 54,
+    "hp": 199
+  },
+  "monster:573": {
+    "level": 54,
+    "hp": 570
+  },
+  "monster:574": {
+    "level": 54,
+    "hp": 570
+  },
+  "monster:575": {
+    "level": 54,
+    "hp": 1246
+  },
+  "monster:576": {
+    "level": 54,
+    "hp": 1246
+  },
+  "monster:577": {
+    "level": 54,
+    "hp": 598
+  },
+  "monster:578": {
+    "level": 54,
+    "hp": 598
+  },
+  "monster:579": {
+    "level": 54,
+    "hp": 598
+  },
+  "monster:580": {
+    "level": 54,
+    "hp": 598
+  },
+  "monster:581": {
+    "level": 48,
+    "hp": 3600
+  },
+  "monster:582": {
+    "level": 48,
+    "hp": 3600
+  },
+  "monster:583": {
+    "level": 48,
+    "hp": 7980
+  },
+  "monster:584": {
+    "level": 55,
+    "hp": 2660
+  },
+  "monster:585": {
+    "level": 55,
+    "hp": 2280
+  },
+  "monster:586": {
+    "level": 55,
+    "hp": 7600
+  },
+  "monster:587": {
+    "level": 55,
+    "hp": 9496
+  },
+  "monster:588": {
+    "level": 55,
+    "hp": 13300
+  },
+  "monster:589": {
+    "level": 46,
+    "hp": 320
+  },
+  "monster:590": {
+    "level": 46,
+    "hp": 320
+  },
+  "monster:591": {
+    "level": 46,
+    "hp": 380
+  },
+  "monster:592": {
+    "level": 46,
+    "hp": 380
+  },
+  "monster:593": {
+    "level": 46,
+    "hp": 590
+  },
+  "monster:594": {
+    "level": 46,
+    "hp": 590
+  },
+  "monster:595": {
+    "level": 46,
+    "hp": 730
+  },
+  "monster:596": {
+    "level": 46,
+    "hp": 280
+  },
+  "monster:597": {
+    "level": 46,
+    "hp": 280
+  },
+  "monster:598": {
+    "level": 46,
+    "hp": 680
+  },
+  "monster:599": {
+    "level": 46,
+    "hp": 680
+  },
+  "monster:600": {
+    "level": 51,
+    "hp": 2750
+  },
+  "monster:601": {
+    "level": 49,
+    "hp": 3040
+  },
+  "monster:602": {
+    "level": 57,
+    "hp": 10336
+  },
+  "monster:603": {
+    "level": 49,
+    "hp": 16720
+  },
+  "monster:604": {
+    "level": 49,
+    "hp": 6460
+  },
+  "monster:605": {
+    "level": 49,
+    "hp": 8638
+  },
+  "monster:606": {
+    "level": 57,
+    "hp": 12160
+  },
+  "monster:607": {
+    "level": 57,
+    "hp": 4180
+  },
+  "monster:608": {
+    "level": 49,
+    "hp": 3420
+  },
+  "monster:609": {
+    "level": 54,
+    "hp": 760
+  },
+  "monster:610": {
+    "level": 54,
+    "hp": 760
+  },
+  "monster:611": {
+    "level": 59,
+    "hp": 1140
+  },
+  "monster:612": {
+    "level": 59,
+    "hp": 1140
+  },
+  "monster:613": {
+    "level": 54,
+    "hp": 380
+  },
+  "monster:614": {
+    "level": 54,
+    "hp": 380
+  },
+  "monster:615": {
+    "level": 54,
+    "hp": 798
+  },
+  "monster:616": {
+    "level": 59,
+    "hp": 6270
+  },
+  "monster:617": {
+    "level": 54,
+    "hp": 380
+  },
+  "monster:618": {
+    "level": 54,
+    "hp": 380
+  },
+  "monster:619": {
+    "level": 50,
+    "hp": 3040
+  },
+  "monster:620": {
+    "level": 57,
+    "hp": 8638
+  },
+  "monster:621": {
+    "level": 57,
+    "hp": 13300
+  },
+  "monster:622": {
+    "level": 60,
+    "hp": 285
+  },
+  "monster:623": {
+    "level": 60,
+    "hp": 285
+  },
+  "monster:624": {
+    "level": 60,
+    "hp": 285
+  },
+  "monster:625": {
+    "level": 60,
+    "hp": 304
+  },
+  "monster:626": {
+    "level": 60,
+    "hp": 304
+  },
+  "monster:627": {
+    "level": 60,
+    "hp": 380
+  },
+  "monster:628": {
+    "level": 60,
+    "hp": 380
+  },
+  "monster:629": {
+    "level": 60,
+    "hp": 760
+  },
+  "monster:630": {
+    "level": 60,
+    "hp": 760
+  },
+  "monster:631": {
+    "level": 50,
+    "hp": 7600
+  },
+  "monster:632": {
+    "level": 57,
+    "hp": 2840
+  },
+  "monster:633": {
+    "level": 50,
+    "hp": 3040
+  },
+  "monster:634": {
+    "level": 50,
+    "hp": 7600
+  },
+  "monster:635": {
+    "level": 57,
+    "hp": 3040
+  },
+  "monster:636": {
+    "level": 57,
+    "hp": 13300
+  },
+  "monster:637": {
+    "level": 55,
+    "hp": 2992
+  },
+  "monster:638": {
+    "level": 64,
+    "hp": 304
+  },
+  "monster:639": {
+    "level": 64,
+    "hp": 304
+  },
+  "monster:640": {
+    "level": 72,
+    "hp": 266
+  },
+  "monster:641": {
+    "level": 72,
+    "hp": 266
+  },
+  "monster:642": {
+    "level": 64,
+    "hp": 342
+  },
+  "monster:643": {
+    "level": 64,
+    "hp": 342
+  },
+  "monster:644": {
+    "level": 77,
+    "hp": 798
+  },
+  "monster:645": {
+    "level": 77,
+    "hp": 798
+  },
+  "monster:646": {
+    "level": 64,
+    "hp": 646
+  },
+  "monster:647": {
+    "level": 64,
+    "hp": 646
+  },
+  "monster:648": {
+    "level": 64,
+    "hp": 370
+  },
+  "monster:649": {
+    "level": 72,
+    "hp": 228
+  },
+  "monster:650": {
+    "level": 72,
+    "hp": 228
+  },
+  "monster:651": {
+    "level": 77,
+    "hp": 798
+  },
+  "monster:652": {
+    "level": 77,
+    "hp": 1140
+  },
+  "monster:653": {
+    "level": 51,
+    "hp": 3420
+  },
+  "monster:654": {
+    "level": 51,
+    "hp": 8638
+  },
+  "monster:655": {
+    "level": 58,
+    "hp": 6460
+  },
+  "monster:656": {
+    "level": 58,
+    "hp": 3040
+  },
+  "monster:657": {
+    "level": 51,
+    "hp": 15960
+  },
+  "monster:658": {
+    "level": 78,
+    "hp": 3040
+  },
+  "monster:659": {
+    "level": 78,
+    "hp": 7600
+  },
+  "monster:660": {
+    "level": 82,
+    "hp": 4940
+  },
+  "monster:661": {
+    "level": 82,
+    "hp": 13300
+  },
+  "monster:662": {
+    "level": 82,
+    "hp": 6080
+  },
+  "monster:663": {
+    "level": 70,
+    "hp": 342
+  },
+  "monster:664": {
+    "level": 70,
+    "hp": 342
+  },
+  "monster:665": {
+    "level": 70,
+    "hp": 437
+  },
+  "monster:666": {
+    "level": 70,
+    "hp": 437
+  },
+  "monster:667": {
+    "level": 70,
+    "hp": 741
+  },
+  "monster:668": {
+    "level": 70,
+    "hp": 741
+  },
+  "monster:669": {
+    "level": 70,
+    "hp": 304
+  },
+  "monster:670": {
+    "level": 70,
+    "hp": 304
+  },
+  "monster:671": {
+    "level": 68,
+    "hp": 8638
+  },
+  "monster:672": {
+    "level": 72,
+    "hp": 361
+  },
+  "monster:673": {
+    "level": 72,
+    "hp": 361
+  },
+  "monster:674": {
+    "level": 72,
+    "hp": 361
+  },
+  "monster:675": {
+    "level": 72,
+    "hp": 285
+  },
+  "monster:676": {
+    "level": 72,
+    "hp": 285
+  },
+  "monster:677": {
+    "level": 72,
+    "hp": 285
+  },
+  "monster:678": {
+    "level": 77,
+    "hp": 11400
+  },
+  "monster:679": {
+    "level": 68,
+    "hp": 7600
+  },
+  "monster:680": {
+    "level": 75,
+    "hp": 11400
+  },
+  "monster:681": {
+    "level": 68,
+    "hp": 700
+  },
+  "monster:682": {
+    "level": 68,
+    "hp": 700
+  },
+  "monster:683": {
+    "level": 68,
+    "hp": 440
+  },
+  "monster:684": {
+    "level": 68,
+    "hp": 440
+  },
+  "monster:685": {
+    "level": 68,
+    "hp": 440
+  },
+  "monster:686": {
+    "level": 68,
+    "hp": 340
+  },
+  "monster:687": {
+    "level": 68,
+    "hp": 640
+  },
+  "monster:688": {
+    "level": 68,
+    "hp": 640
+  },
+  "monster:689": {
+    "level": 68,
+    "hp": 210
+  },
+  "monster:690": {
+    "level": 68,
+    "hp": 210
+  },
+  "monster:691": {
+    "level": 71,
+    "hp": 7600
+  },
+  "monster:692": {
+    "level": 71,
+    "hp": 4360
+  },
+  "monster:693": {
+    "level": 79,
+    "hp": 11400
+  },
+  "monster:694": {
+    "level": 71,
+    "hp": 11400
+  },
+  "monster:695": {
+    "level": 70,
+    "hp": 380
+  },
+  "monster:696": {
+    "level": 70,
+    "hp": 380
+  },
+  "monster:697": {
+    "level": 70,
+    "hp": 730
+  },
+  "monster:698": {
+    "level": 70,
+    "hp": 400
+  },
+  "monster:699": {
+    "level": 70,
+    "hp": 400
+  },
+  "monster:700": {
+    "level": 75,
+    "hp": 1740
+  },
+  "monster:701": {
+    "level": null,
+    "hp": 1740
+  },
+  "monster:702": {
+    "level": 75,
+    "hp": 1540
+  },
+  "monster:703": {
+    "level": 75,
+    "hp": 5770
+  },
+  "monster:704": {
+    "level": 75,
+    "hp": 11400
+  },
+  "monster:705": {
+    "level": null,
+    "hp": 11400
+  },
+  "monster:706": {
+    "level": 73,
+    "hp": 2660
+  },
+  "monster:707": {
+    "level": 73,
+    "hp": 4360
+  },
+  "monster:708": {
+    "level": 73,
+    "hp": 12160
+  },
+  "monster:709": {
+    "level": 73,
+    "hp": 10336
+  },
+  "monster:710": {
+    "level": 80,
+    "hp": 13300
+  },
+  "monster:711": {
+    "level": 80,
+    "hp": 4180
+  },
+  "monster:712": {
+    "level": 73,
+    "hp": 16720
+  },
+  "monster:713": {
+    "level": 74,
+    "hp": 437
+  },
+  "monster:714": {
+    "level": 74,
+    "hp": 3052
+  },
+  "monster:715": {
+    "level": 74,
+    "hp": 798
+  },
+  "monster:716": {
+    "level": 74,
+    "hp": 5586
+  },
+  "monster:717": {
+    "level": 81,
+    "hp": 730
+  },
+  "monster:718": {
+    "level": 81,
+    "hp": 730
+  },
+  "monster:719": {
+    "level": 81,
+    "hp": 1050
+  },
+  "monster:720": {
+    "level": 76,
+    "hp": 1150
+  },
+  "monster:721": {
+    "level": 76,
+    "hp": 1150
+  },
+  "monster:722": {
+    "level": 81,
+    "hp": 2750
+  },
+  "monster:723": {
+    "level": 79,
+    "hp": 18240
+  },
+  "monster:724": {
+    "level": 79,
+    "hp": 15960
+  },
+  "monster:725": {
+    "level": 86,
+    "hp": 4180
+  },
+  "monster:726": {
+    "level": 86,
+    "hp": 9496
+  },
+  "monster:727": {
+    "level": 76,
+    "hp": 304
+  },
+  "monster:728": {
+    "level": 76,
+    "hp": 304
+  },
+  "monster:729": {
+    "level": 81,
+    "hp": 798
+  },
+  "monster:730": {
+    "level": 81,
+    "hp": 798
+  },
+  "monster:731": {
+    "level": 76,
+    "hp": 1246
+  },
+  "monster:732": {
+    "level": 76,
+    "hp": 1246
+  },
+  "monster:733": {
+    "level": 76,
+    "hp": 2992
+  },
+  "monster:734": {
+    "level": 80,
+    "hp": 3600
+  },
+  "monster:735": {
+    "level": 80,
+    "hp": 7980
+  },
+  "monster:736": {
+    "level": 87,
+    "hp": 6080
+  },
+  "monster:737": {
+    "level": 87,
+    "hp": 14440
+  },
+  "monster:738": {
+    "level": 78,
+    "hp": 370
+  },
+  "monster:739": {
+    "level": 83,
+    "hp": 1895
+  },
+  "monster:740": {
+    "level": 83,
+    "hp": 1895
+  },
+  "monster:741": {
+    "level": 81,
+    "hp": 16720
+  },
+  "monster:742": {
+    "level": 81,
+    "hp": 15960
+  },
+  "monster:743": {
+    "level": 81,
+    "hp": 15960
+  },
+  "monster:744": {
+    "level": 81,
+    "hp": 22800
+  },
+  "monster:745": {
+    "level": 100,
+    "hp": 304
+  },
+  "monster:746": {
+    "level": 100,
+    "hp": 304
+  },
+  "monster:747": {
+    "level": 100,
+    "hp": 798
+  },
+  "monster:748": {
+    "level": 100,
+    "hp": 798
+  },
+  "monster:749": {
+    "level": 105,
+    "hp": 1672
+  },
+  "monster:750": {
+    "level": 100,
+    "hp": 798
+  },
+  "monster:751": {
+    "level": null,
+    "hp": 798
+  },
+  "monster:752": {
+    "level": 105,
+    "hp": 11400
+  },
+  "monster:753": {
+    "level": 105,
+    "hp": 11400
+  },
+  "monster:754": {
+    "level": 83,
+    "hp": 13300
+  },
+  "monster:755": {
+    "level": 108,
+    "hp": 798
+  },
+  "monster:756": {
+    "level": 108,
+    "hp": 798
+  },
+  "monster:757": {
+    "level": 113,
+    "hp": 1895
+  },
+  "monster:758": {
+    "level": 113,
+    "hp": 1895
+  },
+  "monster:759": {
+    "level": 113,
+    "hp": 1672
+  },
+  "monster:760": {
+    "level": 93,
+    "hp": 15960
+  },
+  "monster:761": {
+    "level": 99,
+    "hp": 22800
+  },
+  "monster:762": {
+    "level": 121,
+    "hp": 1490
+  },
+  "monster:763": {
+    "level": 121,
+    "hp": 1895
+  },
+  "monster:764": {
+    "level": 121,
+    "hp": 1895
+  },
+  "monster:765": {
+    "level": 116,
+    "hp": 6270
+  },
+  "monster:766": {
+    "level": 116,
+    "hp": 1246
+  },
+  "monster:767": {
+    "level": 116,
+    "hp": 1246
+  },
+  "monster:768": {
+    "level": 99,
+    "hp": 11400
+  },
+  "monster:769": {
+    "level": 99,
+    "hp": 11400
+  },
+  "monster:770": {
+    "level": 180,
+    "hp": 24320
+  },
+  "monster:771": {
+    "level": 90,
+    "hp": 22800
+  },
+  "monster:772": {
+    "level": 92,
+    "hp": 3800
+  },
+  "monster:773": {
+    "level": 92,
+    "hp": 3800
+  },
+  "monster:774": {
+    "level": 92,
+    "hp": 24320
+  },
+  "monster:775": {
+    "level": 92,
+    "hp": 720
+  },
+  "monster:776": {
+    "level": 92,
+    "hp": 720
+  },
+  "monster:777": {
+    "level": 92,
+    "hp": 720
+  },
+  "monster:778": {
+    "level": 92,
+    "hp": 720
+  },
+  "monster:779": {
+    "level": 92,
+    "hp": 720
+  },
+  "monster:780": {
+    "level": 92,
+    "hp": 720
+  },
+  "monster:781": {
+    "level": 94,
+    "hp": 720
+  },
+  "monster:782": {
+    "level": 94,
+    "hp": 19760
+  },
+  "monster:783": {
+    "level": 100,
+    "hp": 18800
+  },
+  "monster:784": {
+    "level": 130,
+    "hp": 4880
+  },
+  "monster:785": {
+    "level": 130,
+    "hp": 4880
+  },
+  "monster:786": {
+    "level": 130,
+    "hp": 4880
+  },
+  "monster:787": {
+    "level": 130,
+    "hp": 17760
+  },
+  "monster:788": {
+    "level": 200,
+    "hp": 13000
+  },
+  "monster:789": {
+    "level": 180,
+    "hp": 7000
+  },
+  "monster:790": {
+    "level": 180,
+    "hp": 10600
+  },
+  "monster:791": {
+    "level": 180,
+    "hp": 7000
+  },
+  "monster:792": {
+    "level": 180,
+    "hp": 6800
+  },
+  "monster:793": {
+    "level": 180,
+    "hp": 7000
+  },
+  "monster:794": {
+    "level": 180,
+    "hp": 6800
+  },
+  "monster:795": {
+    "level": 180,
+    "hp": 7000
+  },
+  "monster:796": {
+    "level": 200,
+    "hp": 15650
+  },
+  "monster:797": {
+    "level": 1,
+    "hp": 576
+  },
+  "monster:798": {
+    "level": 1,
+    "hp": 576
+  },
+  "monster:799": {
+    "level": 1,
+    "hp": 576
+  },
+  "monster:800": {
+    "level": 1,
+    "hp": 924
+  },
+  "monster:801": {
+    "level": 1,
+    "hp": 1000
+  },
+  "monster:802": {
+    "level": 2,
+    "hp": 1472
+  },
+  "monster:803": {
+    "level": 2,
+    "hp": 207
+  },
+  "monster:804": {
+    "level": 2,
+    "hp": 207
+  },
+  "monster:805": {
+    "level": 2,
+    "hp": 1472
+  },
+  "monster:806": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:807": {
+    "level": 2,
+    "hp": 207
+  },
+  "monster:808": {
+    "level": 2,
+    "hp": 207
+  },
+  "monster:809": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:810": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:811": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:812": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:813": {
+    "level": 2,
+    "hp": 207
+  },
+  "monster:814": {
+    "level": 6,
+    "hp": 380
+  },
+  "monster:815": {
+    "level": 6,
+    "hp": 4050
+  },
+  "monster:816": {
+    "level": 8,
+    "hp": 4560
+  },
+  "monster:817": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:818": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:819": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:820": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:821": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:822": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:823": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:824": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:825": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:826": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:827": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:828": {
+    "level": null,
+    "hp": 207
+  },
+  "monster:829": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:830": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:831": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:832": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:833": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:834": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:835": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:836": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:837": {
+    "level": 8,
+    "hp": 207
+  },
+  "monster:838": {
+    "level": 10,
+    "hp": 5255
+  },
+  "monster:839": {
+    "level": 10,
+    "hp": 217
+  },
+  "monster:840": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:841": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:842": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:843": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:844": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:845": {
+    "level": 10,
+    "hp": 217
+  },
+  "monster:846": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:847": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:848": {
+    "level": 10,
+    "hp": 217
+  },
+  "monster:849": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:850": {
+    "level": null,
+    "hp": 217
+  },
+  "monster:851": {
+    "level": null,
+    "hp": 247
+  },
+  "monster:852": {
+    "level": 24,
+    "hp": 4150
+  },
+  "monster:853": {
+    "level": 36,
+    "hp": 3040
+  },
+  "monster:854": {
+    "level": 36,
+    "hp": 4790
+  },
+  "monster:855": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:856": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:857": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:858": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:859": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:860": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:861": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:862": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:863": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:864": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:865": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:866": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:867": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:868": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:869": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:870": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:871": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:872": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:873": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:874": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:875": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:876": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:877": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:878": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:879": {
+    "level": null,
+    "hp": 271
+  },
+  "monster:880": {
+    "level": null,
+    "hp": 271
+  },
+  "monster:881": {
+    "level": null,
+    "hp": 271
+  },
+  "monster:882": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:883": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:884": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:885": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:886": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:887": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:888": {
+    "level": 36,
+    "hp": 231
+  },
+  "monster:889": {
+    "level": 39,
+    "hp": 1400
+  },
+  "monster:890": {
+    "level": 40,
+    "hp": 9880
+  },
+  "monster:891": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:892": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:893": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:894": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:895": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:896": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:897": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:898": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:899": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:900": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:901": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:902": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:903": {
+    "level": 40,
+    "hp": 490
+  },
+  "monster:904": {
+    "level": 42,
+    "hp": 5450
+  },
+  "monster:905": {
+    "level": 42,
+    "hp": 11400
+  },
+  "monster:906": {
+    "level": 42,
+    "hp": 231
+  },
+  "monster:907": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:908": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:909": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:910": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:911": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:912": {
+    "level": 42,
+    "hp": 231
+  },
+  "monster:913": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:914": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:915": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:916": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:917": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:918": {
+    "level": 42,
+    "hp": 231
+  },
+  "monster:919": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:920": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:921": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:922": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:923": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:924": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:925": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:926": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:927": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:928": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:929": {
+    "level": null,
+    "hp": 231
+  },
+  "monster:930": {
+    "level": null,
+    "hp": 271
+  },
+  "monster:931": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:932": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:933": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:934": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:935": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:936": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:937": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:938": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:939": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:940": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:941": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:942": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:943": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:944": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:945": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:946": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:947": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:948": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:949": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:950": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:951": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:952": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:953": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:954": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:955": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:956": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:957": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:958": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:959": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:960": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:961": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:962": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:963": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:964": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:965": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:966": {
+    "level": 50,
+    "hp": 2541
+  },
+  "monster:967": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:968": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:969": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:970": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:971": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:972": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:973": {
+    "level": 50,
+    "hp": 347
+  },
+  "monster:974": {
+    "level": 51,
+    "hp": 9500
+  },
+  "monster:975": {
+    "level": 51,
+    "hp": 347
+  },
+  "monster:976": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:977": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:978": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:979": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:980": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:981": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:982": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:983": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:984": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:985": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:986": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:987": {
+    "level": 51,
+    "hp": 347
+  },
+  "monster:988": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:989": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:990": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:991": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:992": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:993": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:994": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:995": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:996": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:997": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:998": {
+    "level": 51,
+    "hp": 347
+  },
+  "monster:999": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1000": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1001": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1002": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1003": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1004": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1005": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1006": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1007": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1008": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1009": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1010": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1011": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1012": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1013": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1014": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1015": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1016": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1017": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1018": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1019": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1020": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1021": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1022": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1023": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1024": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1025": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1026": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1027": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1028": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1029": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1030": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1031": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1032": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1033": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1034": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1035": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1036": {
+    "level": 52,
+    "hp": 2541
+  },
+  "monster:1037": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1038": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1039": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1040": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1041": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1042": {
+    "level": 52,
+    "hp": 347
+  },
+  "monster:1043": {
+    "level": 53,
+    "hp": 14250
+  },
+  "monster:1044": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1045": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1046": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1047": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1048": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1049": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1050": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1051": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1052": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1053": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1054": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1055": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1056": {
+    "level": 53,
+    "hp": 347
+  },
+  "monster:1057": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1058": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1059": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1060": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1061": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1062": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1063": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1064": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1065": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1066": {
+    "level": 53,
+    "hp": 347
+  },
+  "monster:1067": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1068": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1069": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1070": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1071": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1072": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1073": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1074": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1075": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1076": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1077": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1078": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1079": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1080": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1081": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1082": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1083": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1084": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1085": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1086": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1087": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1088": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1089": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1090": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1091": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1092": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1093": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1094": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1095": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1096": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1097": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1098": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1099": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1100": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1101": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1102": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1103": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1104": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1105": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1106": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1107": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1108": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1109": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1110": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1111": {
+    "level": 54,
+    "hp": 2541
+  },
+  "monster:1112": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1113": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1114": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1115": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1116": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1117": {
+    "level": 54,
+    "hp": 347
+  },
+  "monster:1118": {
+    "level": 55,
+    "hp": 9500
+  },
+  "monster:1119": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1120": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1121": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1122": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1123": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1124": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1125": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1126": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1127": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1128": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1129": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1130": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1131": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1132": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1133": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1134": {
+    "level": 55,
+    "hp": 347
+  },
+  "monster:1135": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1136": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1137": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1138": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1139": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1140": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1141": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1142": {
+    "level": 55,
+    "hp": 347
+  },
+  "monster:1143": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1144": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1145": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1146": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1147": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1148": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1149": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1150": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1151": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1152": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1153": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1154": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1155": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1156": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1157": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1158": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1159": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1160": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1161": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1162": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1163": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1164": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1165": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1166": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1167": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1168": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1169": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1170": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1171": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1172": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1173": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1174": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1175": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1176": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1177": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1178": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1179": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1180": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1181": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1182": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1183": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1184": {
+    "level": 56,
+    "hp": 2541
+  },
+  "monster:1185": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1186": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1187": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1188": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1189": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1190": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1191": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1192": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1193": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1194": {
+    "level": 57,
+    "hp": 7500
+  },
+  "monster:1195": {
+    "level": 57,
+    "hp": 7500
+  },
+  "monster:1196": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1197": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1198": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1199": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1200": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1201": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1202": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1203": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1204": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1205": {
+    "level": 57,
+    "hp": 347
+  },
+  "monster:1206": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1207": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1208": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1209": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1210": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1211": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1212": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1213": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1214": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1215": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1216": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1217": {
+    "level": 57,
+    "hp": 347
+  },
+  "monster:1218": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1219": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1220": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1221": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1222": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1223": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1224": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1225": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1226": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1227": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1228": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1229": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1230": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1231": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1232": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1233": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1234": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1235": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1236": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1237": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1238": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1239": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1240": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1241": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1242": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1243": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1244": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1245": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1246": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1247": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1248": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1249": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1250": {
+    "level": 58,
+    "hp": 11400
+  },
+  "monster:1251": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1252": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1253": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1254": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1255": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1256": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1257": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1258": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1259": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1260": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1261": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1262": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1263": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1264": {
+    "level": 58,
+    "hp": 2541
+  },
+  "monster:1265": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1266": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1267": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1268": {
+    "level": 58,
+    "hp": 347
+  },
+  "monster:1269": {
+    "level": 59,
+    "hp": 9500
+  },
+  "monster:1270": {
+    "level": 59,
+    "hp": 347
+  },
+  "monster:1271": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1272": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1273": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1274": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1275": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1276": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1277": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1278": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1279": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1280": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1281": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1282": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1283": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1284": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1285": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1286": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1287": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1288": {
+    "level": 59,
+    "hp": 347
+  },
+  "monster:1289": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1290": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1291": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1292": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1293": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1294": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1295": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1296": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1297": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1298": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1299": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1300": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1301": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1302": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1303": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1304": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1305": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1306": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1307": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1308": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1309": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1310": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1311": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1312": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1313": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1314": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1315": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1316": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1317": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1318": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1319": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1320": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1321": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1322": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1323": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1324": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1325": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1326": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1327": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1328": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1329": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1330": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1331": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1332": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1333": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1334": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1335": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1336": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1337": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1338": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1339": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1340": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1341": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1342": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1343": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1344": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1345": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1346": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1347": {
+    "level": 60,
+    "hp": 2541
+  },
+  "monster:1348": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1349": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1350": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1351": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1352": {
+    "level": 61,
+    "hp": 9500
+  },
+  "monster:1353": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1354": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1355": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1356": {
+    "level": 61,
+    "hp": 347
+  },
+  "monster:1357": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1358": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1359": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1360": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1361": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1362": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1363": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1364": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1365": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1366": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1367": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1368": {
+    "level": 61,
+    "hp": 347
+  },
+  "monster:1369": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1370": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1371": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1372": {
+    "level": 61,
+    "hp": 347
+  },
+  "monster:1373": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1374": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1375": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1376": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1377": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1378": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1379": {
+    "level": null,
+    "hp": 370
+  },
+  "monster:1380": {
+    "level": 62,
+    "hp": 14250
+  },
+  "monster:1381": {
+    "level": 64,
+    "hp": 15200
+  },
+  "monster:1382": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1383": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1384": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1385": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1386": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1387": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1388": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1389": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1390": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1391": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1392": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1393": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1394": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1395": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1396": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1397": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1398": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1399": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1400": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1401": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1402": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1403": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1404": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1405": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1406": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1407": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1408": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1409": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1410": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1411": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1412": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1413": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1414": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1415": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1416": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1417": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1418": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1419": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1420": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1421": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1422": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1423": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1424": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1425": {
+    "level": 64,
+    "hp": 463
+  },
+  "monster:1426": {
+    "level": 68,
+    "hp": 1140
+  },
+  "monster:1427": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1428": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1429": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1430": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1431": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1432": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1433": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1434": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1435": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1436": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1437": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1438": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1439": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1440": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1441": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1442": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1443": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1444": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1445": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1446": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1447": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1448": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1449": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1450": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1451": {
+    "level": 74,
+    "hp": 14250
+  },
+  "monster:1452": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1453": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1454": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1455": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1456": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1457": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1458": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1459": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1460": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1461": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1462": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1463": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1464": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1465": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1466": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1467": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1468": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1469": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1470": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1471": {
+    "level": 74,
+    "hp": 2541
+  },
+  "monster:1472": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1473": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1474": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1475": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1476": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1477": {
+    "level": 74,
+    "hp": 463
+  },
+  "monster:1478": {
+    "level": 76,
+    "hp": 12350
+  },
+  "monster:1479": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1480": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1481": {
+    "level": 76,
+    "hp": 494
+  },
+  "monster:1482": {
+    "level": 85,
+    "hp": 16150
+  },
+  "monster:1483": {
+    "level": 95,
+    "hp": 15650
+  },
+  "monster:1484": {
+    "level": 105,
+    "hp": 16650
+  },
+  "monster:1485": {
+    "level": 115,
+    "hp": 17650
+  },
+  "monster:1486": {
+    "level": 125,
+    "hp": 18650
+  },
+  "monster:1487": {
+    "level": 135,
+    "hp": 19650
+  },
+  "monster:1488": {
+    "level": 145,
+    "hp": 20650
+  },
+  "monster:1489": {
+    "level": 255,
+    "hp": 25650
+  },
+  "monster:1490": {
+    "level": 85,
+    "hp": 4992
+  },
+  "monster:1491": {
+    "level": 85,
+    "hp": 6656
+  },
+  "monster:1492": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1493": {
+    "level": null,
+    "hp": 494
+  },
+  "monster:1494": {
+    "level": 85,
+    "hp": 494
+  },
+  "monster:1495": {
+    "level": 85,
+    "hp": 2400
+  },
+  "monster:1496": {
+    "level": 85,
+    "hp": 2400
+  },
+  "monster:1497": {
+    "level": 2,
+    "hp": 1686
+  },
+  "monster:1498": {
+    "level": 2,
+    "hp": 231
+  },
+  "monster:1499": {
+    "level": 2,
+    "hp": 231
+  },
+  "monster:1500": {
+    "level": 12,
+    "hp": 216
+  },
+  "monster:1501": {
+    "level": 12,
+    "hp": 170
+  },
+  "monster:1502": {
+    "level": 12,
+    "hp": 182
+  },
+  "monster:1503": {
+    "level": 11,
+    "hp": 1685
+  },
+  "monster:1504": {
+    "level": 11,
+    "hp": 1720
+  },
+  "monster:1505": {
+    "level": 11,
+    "hp": 1890
+  },
+  "monster:1506": {
+    "level": 26,
+    "hp": 2072
+  },
+  "monster:1507": {
+    "level": 26,
+    "hp": 142
+  },
+  "monster:1508": {
+    "level": 26,
+    "hp": 180
+  },
+  "monster:1509": {
+    "level": 18,
+    "hp": 2820
+  },
+  "monster:1510": {
+    "level": 18,
+    "hp": 190
+  },
+  "monster:1511": {
+    "level": 18,
+    "hp": 190
+  },
+  "monster:1512": {
+    "level": 37,
+    "hp": 11500
+  },
+  "monster:1513": {
+    "level": 24,
+    "hp": 6620
+  },
+  "monster:1514": {
+    "level": 24,
+    "hp": 4760
+  },
+  "monster:1515": {
+    "level": 24,
+    "hp": 4760
+  },
+  "monster:1516": {
+    "level": 24,
+    "hp": 4389
+  },
+  "monster:1517": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1518": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1519": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1520": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1521": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1522": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1523": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1524": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1525": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1526": {
+    "level": 20,
+    "hp": 190
+  },
+  "monster:1527": {
+    "level": null,
+    "hp": 14250
+  },
+  "monster:1528": {
+    "level": 35,
+    "hp": 380
+  },
+  "monster:1529": {
+    "level": null,
+    "hp": 798
+  },
+  "monster:1530": {
+    "level": 40,
+    "hp": 15680
+  },
+  "monster:1531": {
+    "level": 35,
+    "hp": 380
+  },
+  "monster:1532": {
+    "level": 35,
+    "hp": 380
+  },
+  "monster:1533": {
+    "level": 35,
+    "hp": 798
+  },
+  "monster:1534": {
+    "level": 35,
+    "hp": 798
+  },
+  "monster:1535": {
+    "level": 35,
+    "hp": 798
+  },
+  "monster:1536": {
+    "level": 35,
+    "hp": 798
+  },
+  "monster:1537": {
+    "level": 35,
+    "hp": 380
+  },
+  "monster:1538": {
+    "level": 35,
+    "hp": 380
+  },
+  "monster:1539": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1540": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1541": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1542": {
+    "level": 17,
+    "hp": 142
+  },
+  "monster:1543": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1544": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1545": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1546": {
+    "level": 17,
+    "hp": 710
+  },
+  "monster:1547": {
+    "level": 17,
+    "hp": 710
+  },
+  "monster:1548": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1549": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1550": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1551": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1552": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1553": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1554": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1555": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1556": {
+    "level": 17,
+    "hp": 190
+  },
+  "monster:1557": {
+    "level": 32,
+    "hp": 4160
+  },
+  "monster:1558": {
+    "level": 32,
+    "hp": 320
+  },
+  "monster:1559": {
+    "level": 38,
+    "hp": 3800
+  },
+  "monster:1560": {
+    "level": 38,
+    "hp": 156
+  },
+  "monster:1561": {
+    "level": 38,
+    "hp": 156
+  },
+  "monster:1562": {
+    "level": 38,
+    "hp": 7980
+  },
+  "monster:1563": {
+    "level": 38,
+    "hp": 146
+  },
+  "monster:1564": {
+    "level": 38,
+    "hp": 146
+  },
+  "monster:1565": {
+    "level": 38,
+    "hp": 2750
+  },
+  "monster:1566": {
+    "level": 38,
+    "hp": 188
+  },
+  "monster:1567": {
+    "level": 38,
+    "hp": 188
+  },
+  "monster:1568": {
+    "level": 32,
+    "hp": 7156
+  },
+  "monster:1569": {
+    "level": 34,
+    "hp": 167
+  },
+  "monster:1570": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1571": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1572": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1573": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1574": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1575": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1576": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1577": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1578": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1579": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1580": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1581": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1582": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1583": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1584": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1585": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1586": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1587": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1588": {
+    "level": 33,
+    "hp": 7600
+  },
+  "monster:1589": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1590": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1591": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1592": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1593": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1594": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1595": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1596": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1597": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1598": {
+    "level": 33,
+    "hp": 254
+  },
+  "monster:1599": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1600": {
+    "level": null,
+    "hp": 254
+  },
+  "monster:1601": {
+    "level": 28,
+    "hp": 4370
+  },
+  "monster:1602": {
+    "level": 28,
+    "hp": 798
+  },
+  "monster:1603": {
+    "level": 28,
+    "hp": 798
+  },
+  "monster:1604": {
+    "level": 28,
+    "hp": 6950
+  },
+  "monster:1605": {
+    "level": 28,
+    "hp": 648
+  },
+  "monster:1606": {
+    "level": 28,
+    "hp": 648
+  },
+  "monster:1607": {
+    "level": 28,
+    "hp": 10380
+  },
+  "monster:1608": {
+    "level": 28,
+    "hp": 1805
+  },
+  "monster:1609": {
+    "level": 28,
+    "hp": 1805
+  },
+  "monster:1610": {
+    "level": 38,
+    "hp": 16680
+  },
+  "monster:1611": {
+    "level": 1,
+    "hp": 11500
+  },
+  "monster:1612": {
+    "level": 35,
+    "hp": 261
+  },
+  "monster:1613": {
+    "level": 35,
+    "hp": 627
+  },
+  "monster:1614": {
+    "level": 35,
+    "hp": 798
+  },
+  "monster:1615": {
+    "level": 38,
+    "hp": 271
+  },
+  "monster:1616": {
+    "level": 36,
+    "hp": 7448
+  },
+  "monster:1617": {
+    "level": 36,
+    "hp": 6270
+  },
+  "monster:1618": {
+    "level": 36,
+    "hp": 167
+  },
+  "monster:1619": {
+    "level": 33,
+    "hp": 6384
+  },
+  "monster:1620": {
+    "level": 33,
+    "hp": 271
+  },
+  "monster:1621": {
+    "level": 40,
+    "hp": 271
+  },
+  "monster:1622": {
+    "level": 40,
+    "hp": 167
+  },
+  "monster:1623": {
+    "level": null,
+    "hp": 2992
+  },
+  "monster:1624": {
+    "level": null,
+    "hp": 798
+  },
+  "monster:1625": {
+    "level": null,
+    "hp": 627
+  },
+  "monster:1626": {
+    "level": null,
+    "hp": 188
+  },
+  "monster:1627": {
+    "level": 40,
+    "hp": 271
+  },
+  "monster:1628": {
+    "level": 40,
+    "hp": 271
+  },
+  "monster:1629": {
+    "level": 40,
+    "hp": 167
+  },
+  "monster:1630": {
+    "level": 40,
+    "hp": 167
+  },
+  "monster:1631": {
+    "level": 40,
+    "hp": 2992
+  },
+  "monster:1632": {
+    "level": 40,
+    "hp": 2992
+  },
+  "monster:1633": {
+    "level": 40,
+    "hp": 167
+  },
+  "monster:1634": {
+    "level": 40,
+    "hp": 167
+  },
+  "monster:1635": {
+    "level": 40,
+    "hp": 167
+  },
+  "monster:1636": {
+    "level": 40,
+    "hp": 2992
+  },
+  "monster:1637": {
+    "level": 40,
+    "hp": 2992
+  },
+  "monster:1638": {
+    "level": 40,
+    "hp": 3040
+  },
+  "monster:1639": {
+    "level": 40,
+    "hp": 6270
+  },
+  "monster:1640": {
+    "level": 40,
+    "hp": 1881
+  },
+  "monster:1641": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1642": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1643": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1644": {
+    "level": null,
+    "hp": 6270
+  },
+  "monster:1645": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1646": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1647": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1648": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1649": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1650": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1651": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1652": {
+    "level": 37,
+    "hp": 6270
+  },
+  "monster:1653": {
+    "level": 37,
+    "hp": 6270
+  },
+  "monster:1654": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1655": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1656": {
+    "level": 37,
+    "hp": 6270
+  },
+  "monster:1657": {
+    "level": 37,
+    "hp": 6270
+  },
+  "monster:1658": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1659": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1660": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1661": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1662": {
+    "level": 37,
+    "hp": 209
+  },
+  "monster:1663": {
+    "level": 60,
+    "hp": 5935
+  },
+  "monster:1664": {
+    "level": 60,
+    "hp": 228
+  },
+  "monster:1665": {
+    "level": 60,
+    "hp": 228
+  },
+  "monster:1666": {
+    "level": 62,
+    "hp": 313
+  },
+  "monster:1667": {
+    "level": 62,
+    "hp": 570
+  },
+  "monster:1668": {
+    "level": 62,
+    "hp": 327
+  },
+  "monster:1669": {
+    "level": 62,
+    "hp": 199
+  },
+  "monster:1670": {
+    "level": 62,
+    "hp": 228
+  },
+  "monster:1671": {
+    "level": 62,
+    "hp": 1246
+  },
+  "monster:1672": {
+    "level": 62,
+    "hp": 798
+  },
+  "monster:1673": {
+    "level": 62,
+    "hp": 798
+  },
+  "monster:1674": {
+    "level": 62,
+    "hp": 213
+  },
+  "monster:1675": {
+    "level": 62,
+    "hp": 228
+  },
+  "monster:1676": {
+    "level": 62,
+    "hp": 356
+  },
+  "monster:1677": {
+    "level": 62,
+    "hp": 484
+  },
+  "monster:1678": {
+    "level": 62,
+    "hp": 2992
+  },
+  "monster:1679": {
+    "level": 62,
+    "hp": 1895
+  },
+  "monster:1680": {
+    "level": 62,
+    "hp": 798
+  },
+  "monster:1681": {
+    "level": 54,
+    "hp": 171
+  },
+  "monster:1682": {
+    "level": 54,
+    "hp": 171
+  },
+  "monster:1683": {
+    "level": 54,
+    "hp": 171
+  },
+  "monster:1684": {
+    "level": 54,
+    "hp": 171
+  },
+  "monster:1685": {
+    "level": 54,
+    "hp": 6384
+  },
+  "monster:1686": {
+    "level": 54,
+    "hp": 2541
+  },
+  "monster:1687": {
+    "level": 54,
+    "hp": 2541
+  },
+  "monster:1688": {
+    "level": 56,
+    "hp": 7448
+  },
+  "monster:1689": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1690": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1691": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1692": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1693": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1694": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1695": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1696": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1697": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1698": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1699": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1700": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1701": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1702": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1703": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1704": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1705": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1706": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1707": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1708": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1709": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1710": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1711": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1712": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1713": {
+    "level": 50,
+    "hp": 14250
+  },
+  "monster:1714": {
+    "level": 56,
+    "hp": 6384
+  },
+  "monster:1715": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1716": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1717": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1718": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1719": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1720": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1721": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1722": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1723": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1724": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1725": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1726": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1727": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1728": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1729": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1730": {
+    "level": 56,
+    "hp": 347
+  },
+  "monster:1731": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1732": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1733": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1734": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1735": {
+    "level": null,
+    "hp": 855
+  },
+  "monster:1736": {
+    "level": 55,
+    "hp": 7980
+  },
+  "monster:1737": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1738": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1739": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1740": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1741": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1742": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1743": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1744": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1745": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1746": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1747": {
+    "level": 55,
+    "hp": 484
+  },
+  "monster:1748": {
+    "level": null,
+    "hp": 270
+  },
+  "monster:1749": {
+    "level": null,
+    "hp": 1246
+  },
+  "monster:1750": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1751": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1752": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1753": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1754": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1755": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1756": {
+    "level": 55,
+    "hp": 2520
+  },
+  "monster:1757": {
+    "level": 55,
+    "hp": 5935
+  },
+  "monster:1758": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1759": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1760": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1761": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1762": {
+    "level": 55,
+    "hp": 484
+  },
+  "monster:1763": {
+    "level": 55,
+    "hp": 484
+  },
+  "monster:1764": {
+    "level": 55,
+    "hp": 484
+  },
+  "monster:1765": {
+    "level": 55,
+    "hp": 484
+  },
+  "monster:1766": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1767": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1768": {
+    "level": null,
+    "hp": 679
+  },
+  "monster:1769": {
+    "level": 55,
+    "hp": 6046
+  },
+  "monster:1770": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1771": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1772": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1773": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1774": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1775": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1776": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1777": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1778": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1779": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1780": {
+    "level": 55,
+    "hp": 228
+  },
+  "monster:1781": {
+    "level": null,
+    "hp": 798
+  },
+  "monster:1782": {
+    "level": null,
+    "hp": 356
+  },
+  "monster:1783": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1784": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1785": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1786": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1787": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1788": {
+    "level": 55,
+    "hp": 570
+  },
+  "monster:1789": {
+    "level": 55,
+    "hp": 2128
+  },
+  "monster:1790": {
+    "level": 55,
+    "hp": 3800
+  },
+  "monster:1791": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1792": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1793": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1794": {
+    "level": 55,
+    "hp": 285
+  },
+  "monster:1795": {
+    "level": 55,
+    "hp": 1185
+  },
+  "monster:1796": {
+    "level": 55,
+    "hp": 1185
+  },
+  "monster:1797": {
+    "level": 55,
+    "hp": 1185
+  },
+  "monster:1798": {
+    "level": 55,
+    "hp": 1185
+  },
+  "monster:1799": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1800": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1801": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1802": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1803": {
+    "level": null,
+    "hp": 598
+  },
+  "monster:1804": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1805": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1806": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1807": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1808": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1809": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1810": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1811": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1812": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1813": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1814": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1815": {
+    "level": 50,
+    "hp": 199
+  },
+  "monster:1816": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1817": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1818": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1819": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1820": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1821": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1822": {
+    "level": 50,
+    "hp": 171
+  },
+  "monster:1823": {
+    "level": 50,
+    "hp": 5586
+  },
+  "monster:1824": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1825": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1826": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1827": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1828": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1829": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1830": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1831": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1832": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1833": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1834": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1835": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1836": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1837": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1838": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1839": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1840": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1841": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1842": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1843": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1844": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1845": {
+    "level": null,
+    "hp": 347
+  },
+  "monster:1846": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1847": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1848": {
+    "level": 60,
+    "hp": 798
+  },
+  "monster:1849": {
+    "level": 60,
+    "hp": 313
+  },
+  "monster:1850": {
+    "level": 60,
+    "hp": 2740
+  },
+  "monster:1851": {
+    "level": 60,
+    "hp": 4790
+  },
+  "monster:1852": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1853": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1854": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1855": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1856": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1857": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1858": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1859": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1860": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1861": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1862": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1863": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1864": {
+    "level": 60,
+    "hp": 347
+  },
+  "monster:1865": {
+    "level": 83,
+    "hp": 1895
+  },
+  "monster:1866": {
+    "level": 83,
+    "hp": 6270
+  },
+  "monster:1867": {
+    "level": 83,
+    "hp": 2992
+  },
+  "monster:1868": {
+    "level": 83,
+    "hp": 13350
+  },
+  "monster:1869": {
+    "level": 78,
+    "hp": 2992
+  },
+  "monster:1870": {
+    "level": 78,
+    "hp": 494
+  },
+  "monster:1871": {
+    "level": 90,
+    "hp": 15200
+  },
+  "monster:1872": {
+    "level": 75,
+    "hp": 5320
+  },
+  "monster:1873": {
+    "level": 70,
+    "hp": 494
+  },
+  "monster:1874": {
+    "level": 70,
+    "hp": 798
+  },
+  "monster:1875": {
+    "level": 70,
+    "hp": 798
+  },
+  "monster:1876": {
+    "level": 70,
+    "hp": 4180
+  },
+  "monster:1877": {
+    "level": 70,
+    "hp": 4180
+  },
+  "monster:1878": {
+    "level": 70,
+    "hp": 4180
+  },
+  "monster:1879": {
+    "level": 70,
+    "hp": 266
+  },
+  "monster:1880": {
+    "level": 75,
+    "hp": 7315
+  },
+  "monster:1881": {
+    "level": 70,
+    "hp": 4389
+  },
+  "monster:1882": {
+    "level": 75,
+    "hp": 11400
+  },
+  "monster:1883": {
+    "level": 70,
+    "hp": 342
+  },
+  "monster:1884": {
+    "level": 79,
+    "hp": 14250
+  },
+  "monster:1885": {
+    "level": 74,
+    "hp": 361
+  },
+  "monster:1886": {
+    "level": 75,
+    "hp": 463
+  },
+  "monster:1887": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1888": {
+    "level": null,
+    "hp": 463
+  },
+  "monster:1889": {
+    "level": 75,
+    "hp": 463
+  },
+  "monster:1890": {
+    "level": 75,
+    "hp": 494
+  },
+  "monster:1891": {
+    "level": 75,
+    "hp": 1140
+  },
+  "monster:1892": {
+    "level": 75,
+    "hp": 2541
+  },
+  "monster:1893": {
+    "level": 75,
+    "hp": 2541
+  },
+  "monster:1894": {
+    "level": 75,
+    "hp": 2541
+  },
+  "monster:1895": {
+    "level": 75,
+    "hp": 2541
+  },
+  "monster:1896": {
+    "level": 75,
+    "hp": 2541
+  },
+  "monster:1897": {
+    "level": 75,
+    "hp": 494
+  },
+  "monster:1898": {
+    "level": 75,
+    "hp": 494
+  },
+  "monster:1899": {
+    "level": 75,
+    "hp": 1140
+  },
+  "monster:1900": {
+    "level": 75,
+    "hp": 2541
+  },
+  "monster:1901": {
+    "level": 75,
+    "hp": 2541
+  },
+  "monster:1902": {
+    "level": 75,
+    "hp": 15250
+  },
+  "monster:1903": {
+    "level": 70,
+    "hp": 11400
+  },
+  "monster:1904": {
+    "level": 80,
+    "hp": 5935
+  },
+  "monster:1905": {
+    "level": 80,
+    "hp": 5935
+  },
+  "monster:1906": {
+    "level": 80,
+    "hp": 5586
+  },
+  "monster:1907": {
+    "level": 80,
+    "hp": 5935
+  },
+  "monster:1908": {
+    "level": 80,
+    "hp": 3052
+  },
+  "monster:1909": {
+    "level": 80,
+    "hp": 5935
+  },
+  "monster:1910": {
+    "level": 80,
+    "hp": 5586
+  },
+  "monster:1911": {
+    "level": 80,
+    "hp": 3052
+  },
+  "monster:1912": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1913": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1914": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1915": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1916": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1917": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1918": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1919": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1920": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1921": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1922": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1923": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1924": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1925": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1926": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1927": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1928": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1929": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1930": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1931": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1932": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1933": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1934": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1935": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1936": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1937": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1938": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1939": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1940": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1941": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1942": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1943": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1944": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1945": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1946": {
+    "level": 1,
+    "hp": 1
+  },
+  "monster:1947": {
+    "level": null,
+    "hp": 1
+  },
+  "monster:1948": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1949": {
+    "level": null,
+    "hp": 1
+  },
+  "monster:1950": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1951": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1952": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1953": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1954": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1955": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1956": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1957": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1958": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1959": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1960": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1961": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1962": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1963": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1964": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1965": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1966": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1967": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1968": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1969": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1970": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1971": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1972": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1973": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1974": {
+    "level": 1,
+    "hp": 1
+  },
+  "monster:1975": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1976": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1977": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1978": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1979": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1980": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1981": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1982": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1983": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1984": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1985": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1986": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1987": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1988": {
+    "level": 1,
+    "hp": 1
+  },
+  "monster:1989": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1990": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1991": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1992": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1993": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1994": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1995": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1996": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1997": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1998": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:1999": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2000": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2001": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2002": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2003": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2004": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2005": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2006": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2007": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2008": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2009": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2010": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2011": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2012": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2013": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2014": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2015": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2016": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2017": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2018": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2019": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2020": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2021": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2022": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2023": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2024": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2025": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2026": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2027": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2028": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2029": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2030": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2031": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2032": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2033": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2034": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2035": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2036": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2037": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2038": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2039": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2040": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2041": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2042": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2043": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2044": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2045": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2046": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2047": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2048": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2049": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2050": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2051": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2052": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2053": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2054": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2055": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2056": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2057": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2058": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2059": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2060": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2061": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2062": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2063": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2064": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2065": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2066": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2067": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2068": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2069": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2070": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2071": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2072": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2073": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2074": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2075": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2076": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2077": {
+    "level": 1,
+    "hp": 1
+  },
+  "monster:2078": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2079": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2080": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2081": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2082": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2083": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2084": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2085": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2086": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2087": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2088": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2089": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2090": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2091": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2092": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2093": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2094": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2095": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2096": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2097": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2098": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2099": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2100": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2101": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2102": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2103": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2104": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2105": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2106": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2107": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2108": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2109": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2110": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2111": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2112": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2113": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2114": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2115": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2116": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2117": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2118": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2119": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2120": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2121": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2122": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2123": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2124": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2125": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2126": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2127": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2128": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2129": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2130": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2131": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2132": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2133": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2134": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2135": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2136": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2137": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2138": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2139": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2140": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2141": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2142": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2143": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2144": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2145": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2146": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2147": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2148": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2149": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2150": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2151": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2152": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2153": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2154": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2155": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2156": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2157": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2158": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2159": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2160": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2161": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2162": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2163": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2164": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2165": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2166": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2167": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2168": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2169": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2170": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2171": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2172": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2173": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2174": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2175": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2176": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2177": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2178": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2179": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2180": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2181": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2182": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2183": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2184": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2185": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2186": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2187": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2188": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2189": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2190": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2191": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2192": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2193": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2194": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2195": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2196": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2197": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2198": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2199": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2200": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2201": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2202": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2203": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2204": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2205": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2206": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2207": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2208": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2209": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2210": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2211": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2212": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2213": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2214": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2215": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2216": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2217": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2218": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2219": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2220": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2221": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2222": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2223": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2224": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2225": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2226": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2227": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2228": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2229": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2230": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2231": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2232": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2233": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2234": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2235": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2236": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2237": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2238": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2239": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2240": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2241": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2242": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2243": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2244": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2245": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2246": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2247": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2248": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2249": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2250": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2251": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2252": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2253": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2254": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2255": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2256": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2257": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2258": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2259": {
+    "level": 1,
+    "hp": 1
+  },
+  "monster:2260": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2261": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2262": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2263": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2264": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2265": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2266": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2267": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2268": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2269": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2270": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2271": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2272": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2273": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2274": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2275": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2276": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2277": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2278": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2279": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2280": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2281": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2282": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2283": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2284": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2285": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2286": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2287": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2288": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2289": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2290": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2291": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2292": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2293": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2294": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2295": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2296": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2297": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2298": {
+    "level": 1,
+    "hp": 1
+  },
+  "monster:2299": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2300": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2301": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2302": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2303": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2304": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2305": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2306": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2307": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2308": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2309": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2310": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2311": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2312": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2313": {
+    "level": null,
+    "hp": 1
+  },
+  "monster:2314": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2315": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2316": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2317": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2318": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2319": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2320": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2321": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2322": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2323": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2324": {
+    "level": 1,
+    "hp": 1
+  },
+  "monster:2325": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2326": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2327": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2328": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2329": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2330": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2331": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2332": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2333": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2334": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2335": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2336": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2337": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2338": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2339": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2340": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2341": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2342": {
+    "level": 50,
+    "hp": 1
+  },
+  "monster:2343": {
+    "level": 50,
+    "hp": 1
+  }
+}

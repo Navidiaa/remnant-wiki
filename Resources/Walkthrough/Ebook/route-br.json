@@ -1,0 +1,446 @@
+{
+  "拉修": {
+    "note": "主角，无路线询问",
+    "options": []
+  },
+  "达维": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 18,
+        "second": 56
+      }
+    ]
+  },
+  "艾玛": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 8,
+        "second": 36
+      }
+    ]
+  },
+  "勃罗特": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 17,
+        "second": 49
+      }
+    ]
+  },
+  "帕克斯": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 15,
+        "second": 53
+      }
+    ]
+  },
+  "托格": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 17,
+        "second": 52
+      }
+    ]
+  },
+  "鲍尔森": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 9,
+        "second": 38
+      }
+    ]
+  },
+  "洛基": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 19,
+        "second": 43
+      }
+    ]
+  },
+  "约根": {
+    "note": "按入队身份",
+    "options": [
+      {
+        "identity": "勇士",
+        "first": 44,
+        "second": 66
+      },
+      {
+        "identity": "贤者",
+        "first": 37,
+        "second": 56
+      },
+      {
+        "identity": "强盗",
+        "first": 75,
+        "second": 97
+      },
+      {
+        "identity": "将军",
+        "first": 76,
+        "second": 96
+      },
+      {
+        "identity": "贵族",
+        "first": 73,
+        "second": 97
+      },
+      {
+        "identity": "魔人",
+        "first": 76,
+        "second": 93
+      },
+      {
+        "identity": "冒险家",
+        "first": 20,
+        "second": 45
+      }
+    ]
+  },
+  "维奥莱特": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 17,
+        "second": 52
+      }
+    ]
+  },
+  "加百利": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 20,
+        "second": 44
+      }
+    ]
+  },
+  "卡德蒙": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 18,
+        "second": 44
+      }
+    ]
+  },
+  "诺拉": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 28,
+        "second": 56
+      }
+    ]
+  },
+  "玛多士": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 36,
+        "second": 56
+      }
+    ]
+  },
+  "鲁沙乌": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 37,
+        "second": 54
+      }
+    ]
+  },
+  "拉贡": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 40,
+        "second": 54
+      }
+    ]
+  },
+  "艾米": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 39,
+        "second": 59
+      }
+    ]
+  },
+  "达里恩": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 37,
+        "second": 60
+      }
+    ]
+  },
+  "格兰尼斯": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 39,
+        "second": 62
+      }
+    ]
+  },
+  "罗伯特": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 39,
+        "second": 59
+      }
+    ]
+  },
+  "高鲁": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 43,
+        "second": 63
+      }
+    ]
+  },
+  "帕里斯": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 45,
+        "second": 68
+      }
+    ]
+  },
+  "艾兰": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 45,
+        "second": 71
+      }
+    ]
+  },
+  "凯特": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 46,
+        "second": 68
+      }
+    ]
+  },
+  "雪莉": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 44,
+        "second": 70
+      }
+    ]
+  },
+  "加戈": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 43,
+        "second": 69
+      }
+    ]
+  },
+  "佐丽安": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 56,
+        "second": 73
+      }
+    ]
+  },
+  "依莉娜": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 69,
+        "second": 91
+      }
+    ]
+  },
+  "西巴尔": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 69,
+        "second": 92
+      }
+    ]
+  },
+  "尤尼梵": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 71,
+        "second": 88
+      }
+    ]
+  },
+  "晴子": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 69,
+        "second": 89
+      }
+    ]
+  },
+  "戈尔公": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 70,
+        "second": 89
+      }
+    ]
+  },
+  "凯利尼娅": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 68,
+        "second": 90
+      }
+    ]
+  },
+  "怀加尔": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 72,
+        "second": 91
+      }
+    ]
+  },
+  "留塞提斯": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 76,
+        "second": 96
+      }
+    ]
+  },
+  "塞尼温": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 83,
+        "second": 103
+      }
+    ]
+  },
+  "佐多": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 82,
+        "second": 102
+      }
+    ]
+  },
+  "鲁多佩": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 83,
+        "second": 103
+      }
+    ]
+  },
+  "汉娜": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 81,
+        "second": 101
+      }
+    ]
+  },
+  "米尔顿": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 85,
+        "second": 105
+      }
+    ]
+  },
+  "辛娜": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 81,
+        "second": 101
+      }
+    ]
+  },
+  "杨": {
+    "note": "",
+    "options": [
+      {
+        "identity": "",
+        "first": 82,
+        "second": 102
+      }
+    ]
+  }
+}

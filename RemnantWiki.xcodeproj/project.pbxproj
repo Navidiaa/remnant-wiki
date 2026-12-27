@@ -1,0 +1,631 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08EDCDB2721DC77863260E96 /* SaveCharacterNames.json in Resources */ = {isa = PBXBuildFile; fileRef = FB71F39EC4FDA402150B245E /* SaveCharacterNames.json */; };
+		0BF5CABE5F12181375B6E108 /* TrainingPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6A0EC1330A5AD1CB564A5C /* TrainingPage.swift */; };
+		0C481B685CFB6CD71E02F7AF /* CareerProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6A4E39BDFCE720D01D6DCEE /* CareerProgress.swift */; };
+		0ECC8E000945E409EB4B136D /* GuildBookGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = A45EABCC72CC6ECDF7DAF9F3 /* GuildBookGuide.swift */; };
+		12C5D8A1AA6FF1A7D825B1CD /* WikiTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37C04B496EDE20ADEB8A9FF /* WikiTests.swift */; };
+		1B0B8D27683C636C10534F95 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = D031888E51EB67ABCB133020 /* Catalog.swift */; };
+		1B9B02C6A4181C96EDD25BFA /* Article.swift in Sources */ = {isa = PBXBuildFile; fileRef = E120DF82C492E2BAEDE17B02 /* Article.swift */; };
+		1C2E3F7B03023DE45B51826F /* LANSaveTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 299F409F4F90E30298CFBD65 /* LANSaveTransport.swift */; };
+		225E9CAFB512272AB4B67C56 /* WikiDropdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4395E8AE9ACC1788C93F2B39 /* WikiDropdown.swift */; };
+		30C12AAA2ACA65B33A1C1369 /* EncounterSizes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43A90227E9F5AD317BA43E89 /* EncounterSizes.swift */; };
+		31823B493B362F9F8EFCEB03 /* TeammateNeedsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EA443B87EB799D288BD2E7 /* TeammateNeedsPage.swift */; };
+		32C683464006A1166B481640 /* GameBattleSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4535D6D2087F3C7CA0FCFF5A /* GameBattleSnapshot.swift */; };
+		3EEF4D1F9CFAFAE11A842C94 /* PartyFormationData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CB293AE10353C904B15C85C /* PartyFormationData.swift */; };
+		3F3A8726D77ADA9BBE9DAB6A /* SaveEditorPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14E470D33C1F80822DDFB34B /* SaveEditorPage.swift */; };
+		44ADFE47B68D34A01FF38216 /* Walkthrough in Resources */ = {isa = PBXBuildFile; fileRef = 6A7D13AD18B87E75166BBA96 /* Walkthrough */; };
+		49498925D39152773828F692 /* AtlasMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4A6F10BEA3CD00C7ABA288D /* AtlasMap.swift */; };
+		49D652628E2D685834B693CE /* PrototypeStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD440A21BFC47C61A56C17E /* PrototypeStyle.swift */; };
+		4D43968D466C9388A09ECFCB /* WeaponThumbnails in Resources */ = {isa = PBXBuildFile; fileRef = DD642190C4EA073FD4DF6023 /* WeaponThumbnails */; };
+		5536F7452ABC369A94B06102 /* ReferenceCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3443616C0DCDD1DB61A31BEA /* ReferenceCatalog.swift */; };
+		63DBE700BE1FE2B408278158 /* WeaponMaterialPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCD84392A4A416372B36B642 /* WeaponMaterialPlanner.swift */; };
+		6998A41E401C9A4C26AC96B9 /* TeammateSave.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14EEBE437BEFA9AD8BE524BF /* TeammateSave.swift */; };
+		6FB6ECB05441ADBBD779C538 /* MaterialProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A2194E76A23A3DB9AA2B040 /* MaterialProgress.swift */; };
+		7581319ABBE13A086F3E1143 /* RegionGuideMaps in Resources */ = {isa = PBXBuildFile; fileRef = B73E34C2C2F1A9AC8107B84B /* RegionGuideMaps */; };
+		80244028CE0C7662EF210480 /* PartyEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 924E0B583D986B332E3DD63A /* PartyEditor.swift */; };
+		80A71B7C4F9C7C4E8027CE30 /* maps in Resources */ = {isa = PBXBuildFile; fileRef = F3756B2C2A8A5C54E47B8EB1 /* maps */; };
+		8A0C4BB7175851FF9B139D61 /* EbookReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDC298E9B4B533ED361EF5CE /* EbookReference.swift */; };
+		8C261DAA2545B0C529D40C14 /* Guide.sqlite in Resources */ = {isa = PBXBuildFile; fileRef = E2790B6AA30B801031965BDD /* Guide.sqlite */; };
+		A18730F76526A4078CFBAB2D /* WikiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8B0E6E0276DE81C6F924AC7 /* WikiApp.swift */; };
+		ABB54C50E2671059F5F74276 /* SkillLearning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5CDAC1D6E54F0F799D2AB4 /* SkillLearning.swift */; };
+		B41C52BAD4457289E1BC1963 /* ShopDirectory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F083E299B0C12204EBA5C78F /* ShopDirectory.swift */; };
+		B82B5708785DD686BDA2B650 /* FormationAcquisition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1098E097C7DF441AD99B80E9 /* FormationAcquisition.swift */; };
+		B971C99BC5102AF82567B3E2 /* ShoppingRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62AD9623906C80678783E1AA /* ShoppingRoute.swift */; };
+		BD3BE01BB7799F235D6E9F3E /* PartyNative.c in Sources */ = {isa = PBXBuildFile; fileRef = F4E452A653C517A7BBF17C47 /* PartyNative.c */; };
+		BF0701A3D9ADA59CAE34214B /* LocalPartySave.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06577F0D0E71C8B89CD77AC0 /* LocalPartySave.swift */; };
+		C085BC44B00193567F2830B9 /* WalkthroughView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB5E473936AFC19F331B6A7A /* WalkthroughView.swift */; };
+		C73DFE6520D395A81111C356 /* SkillLearningDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B3B5E5F5BD661369E290A5 /* SkillLearningDetail.swift */; };
+		CA0931D8B33D166D7C8B72B0 /* ShoppingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3784718AF88DC858FAD5275C /* ShoppingListView.swift */; };
+		CA0DAF9FCEA70AE90C075858 /* WeaponDiagram.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799C3570E1FE3F5E15413115 /* WeaponDiagram.swift */; };
+		CBB3607FBE727B4DEF9AB73D /* GameMaterialTracking.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF69FAE6C7FCCF4D50F18D64 /* GameMaterialTracking.swift */; };
+		D1053B150F07D21B4858A44A /* SideQuestSave.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D7DFB83FA8CE95098D1358E /* SideQuestSave.swift */; };
+		D8CF58F427D3BFF1A725619D /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D584C8929B5F4A4C5DB3839 /* Library.swift */; };
+		DC252343B97F2D11EC771B5C /* MonsterStrength.json in Resources */ = {isa = PBXBuildFile; fileRef = 30B7204AAD1DC6871832CB4C /* MonsterStrength.json */; };
+		DD931126287BF008B5F20D34 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 721B2EB6DC2F9C1422244325 /* Assets.xcassets */; };
+		E0B16498A9A3F513D8C3F1C8 /* LazyLists.swift in Sources */ = {isa = PBXBuildFile; fileRef = B03AC5CFBD88FDABF8D37FFC /* LazyLists.swift */; };
+		E2AF04978DE0A0DB2E232F17 /* GuildTaskSave.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52B044B0A24EDEF6EB5B61C2 /* GuildTaskSave.swift */; };
+		ED675C1737E6D65390754D80 /* GuildTaskRules.json in Resources */ = {isa = PBXBuildFile; fileRef = B2CECA3F8CFB780CE196F354 /* GuildTaskRules.json */; };
+		F3A47797E26B21275C8D2B0D /* Portraits in Resources */ = {isa = PBXBuildFile; fileRef = 078F05BADD02B96123E72D25 /* Portraits */; };
+		F691DC4334287E455A7A75C5 /* PartyPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F09F0F4EEA1326385468806 /* PartyPlanner.swift */; };
+		FA768FD4D147F615FCB7CFF6 /* WalkthroughContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C491724519BCAE26858A2EA7 /* WalkthroughContent.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2503385400CEEAABA54DD67A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 448DB6571351EAE7A0E112EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1504577F2C7DE27A52612835;
+			remoteInfo = RemnantWiki;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		06577F0D0E71C8B89CD77AC0 /* LocalPartySave.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalPartySave.swift; sourceTree = "<group>"; };
+		078F05BADD02B96123E72D25 /* Portraits */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Portraits; path = Resources/Portraits; sourceTree = SOURCE_ROOT; };
+		08D02470758A38D2BBF8F39D /* RemnantWiki.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RemnantWiki.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1098E097C7DF441AD99B80E9 /* FormationAcquisition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormationAcquisition.swift; sourceTree = "<group>"; };
+		13EA443B87EB799D288BD2E7 /* TeammateNeedsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeammateNeedsPage.swift; sourceTree = "<group>"; };
+		14E470D33C1F80822DDFB34B /* SaveEditorPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveEditorPage.swift; sourceTree = "<group>"; };
+		14EEBE437BEFA9AD8BE524BF /* TeammateSave.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeammateSave.swift; sourceTree = "<group>"; };
+		19B3B5E5F5BD661369E290A5 /* SkillLearningDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillLearningDetail.swift; sourceTree = "<group>"; };
+		2481EB1597864C36020BC679 /* RemnantWikiTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RemnantWikiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		299F409F4F90E30298CFBD65 /* LANSaveTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANSaveTransport.swift; sourceTree = "<group>"; };
+		2A2194E76A23A3DB9AA2B040 /* MaterialProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialProgress.swift; sourceTree = "<group>"; };
+		2F09F0F4EEA1326385468806 /* PartyPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyPlanner.swift; sourceTree = "<group>"; };
+		30B7204AAD1DC6871832CB4C /* MonsterStrength.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = MonsterStrength.json; sourceTree = "<group>"; };
+		3443616C0DCDD1DB61A31BEA /* ReferenceCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceCatalog.swift; sourceTree = "<group>"; };
+		3784718AF88DC858FAD5275C /* ShoppingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListView.swift; sourceTree = "<group>"; };
+		3D584C8929B5F4A4C5DB3839 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		4395E8AE9ACC1788C93F2B39 /* WikiDropdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiDropdown.swift; sourceTree = "<group>"; };
+		43A90227E9F5AD317BA43E89 /* EncounterSizes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncounterSizes.swift; sourceTree = "<group>"; };
+		4535D6D2087F3C7CA0FCFF5A /* GameBattleSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameBattleSnapshot.swift; sourceTree = "<group>"; };
+		4AD440A21BFC47C61A56C17E /* PrototypeStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrototypeStyle.swift; sourceTree = "<group>"; };
+		4D7DFB83FA8CE95098D1358E /* SideQuestSave.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SideQuestSave.swift; sourceTree = "<group>"; };
+		52B044B0A24EDEF6EB5B61C2 /* GuildTaskSave.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuildTaskSave.swift; sourceTree = "<group>"; };
+		5CB293AE10353C904B15C85C /* PartyFormationData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyFormationData.swift; sourceTree = "<group>"; };
+		62AD9623906C80678783E1AA /* ShoppingRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingRoute.swift; sourceTree = "<group>"; };
+		6A7D13AD18B87E75166BBA96 /* Walkthrough */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Walkthrough; path = Resources/Walkthrough; sourceTree = SOURCE_ROOT; };
+		6D6A0EC1330A5AD1CB564A5C /* TrainingPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingPage.swift; sourceTree = "<group>"; };
+		6E5CDAC1D6E54F0F799D2AB4 /* SkillLearning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillLearning.swift; sourceTree = "<group>"; };
+		721B2EB6DC2F9C1422244325 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		799C3570E1FE3F5E15413115 /* WeaponDiagram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeaponDiagram.swift; sourceTree = "<group>"; };
+		924E0B583D986B332E3DD63A /* PartyEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyEditor.swift; sourceTree = "<group>"; };
+		A45EABCC72CC6ECDF7DAF9F3 /* GuildBookGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuildBookGuide.swift; sourceTree = "<group>"; };
+		AF69FAE6C7FCCF4D50F18D64 /* GameMaterialTracking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMaterialTracking.swift; sourceTree = "<group>"; };
+		B03AC5CFBD88FDABF8D37FFC /* LazyLists.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LazyLists.swift; sourceTree = "<group>"; };
+		B2CECA3F8CFB780CE196F354 /* GuildTaskRules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = GuildTaskRules.json; sourceTree = "<group>"; };
+		B4A6F10BEA3CD00C7ABA288D /* AtlasMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasMap.swift; sourceTree = "<group>"; };
+		B73E34C2C2F1A9AC8107B84B /* RegionGuideMaps */ = {isa = PBXFileReference; lastKnownFileType = folder; name = RegionGuideMaps; path = Resources/RegionGuideMaps; sourceTree = SOURCE_ROOT; };
+		B85A8776F8DA2A8AF001D721 /* PartyNative.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PartyNative.h; sourceTree = "<group>"; };
+		BB5E473936AFC19F331B6A7A /* WalkthroughView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkthroughView.swift; sourceTree = "<group>"; };
+		C37C04B496EDE20ADEB8A9FF /* WikiTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiTests.swift; sourceTree = "<group>"; };
+		C491724519BCAE26858A2EA7 /* WalkthroughContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkthroughContent.swift; sourceTree = "<group>"; };
+		C8B0E6E0276DE81C6F924AC7 /* WikiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiApp.swift; sourceTree = "<group>"; };
+		CDC298E9B4B533ED361EF5CE /* EbookReference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EbookReference.swift; sourceTree = "<group>"; };
+		D031888E51EB67ABCB133020 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		DCD84392A4A416372B36B642 /* WeaponMaterialPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeaponMaterialPlanner.swift; sourceTree = "<group>"; };
+		DD642190C4EA073FD4DF6023 /* WeaponThumbnails */ = {isa = PBXFileReference; lastKnownFileType = folder; name = WeaponThumbnails; path = Resources/WeaponThumbnails; sourceTree = SOURCE_ROOT; };
+		E120DF82C492E2BAEDE17B02 /* Article.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Article.swift; sourceTree = "<group>"; };
+		E2790B6AA30B801031965BDD /* Guide.sqlite */ = {isa = PBXFileReference; lastKnownFileType = file; path = Guide.sqlite; sourceTree = "<group>"; };
+		F083E299B0C12204EBA5C78F /* ShopDirectory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopDirectory.swift; sourceTree = "<group>"; };
+		F3756B2C2A8A5C54E47B8EB1 /* maps */ = {isa = PBXFileReference; lastKnownFileType = folder; name = maps; path = Shared/Resources/maps; sourceTree = SOURCE_ROOT; };
+		F4E452A653C517A7BBF17C47 /* PartyNative.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = PartyNative.c; sourceTree = "<group>"; };
+		F6A4E39BDFCE720D01D6DCEE /* CareerProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareerProgress.swift; sourceTree = "<group>"; };
+		FB71F39EC4FDA402150B245E /* SaveCharacterNames.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = SaveCharacterNames.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3998F81543B280C8BCAE4E0E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B2CECA3F8CFB780CE196F354 /* GuildTaskRules.json */,
+				30B7204AAD1DC6871832CB4C /* MonsterStrength.json */,
+				FB71F39EC4FDA402150B245E /* SaveCharacterNames.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4EA624D000D14B11517ACD1D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E2790B6AA30B801031965BDD /* Guide.sqlite */,
+			);
+			name = Resources;
+			path = Shared/Resources;
+			sourceTree = "<group>";
+		};
+		59604BF5D1AF0D5C205F62F4 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				3D584C8929B5F4A4C5DB3839 /* Library.swift */,
+				3443616C0DCDD1DB61A31BEA /* ReferenceCatalog.swift */,
+			);
+			name = src;
+			path = Shared/src;
+			sourceTree = "<group>";
+		};
+		76B5637D7FEDD647A4551D42 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C37C04B496EDE20ADEB8A9FF /* WikiTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		BF5F173D839776EC7ECCA5F0 = {
+			isa = PBXGroup;
+			children = (
+				F3756B2C2A8A5C54E47B8EB1 /* maps */,
+				078F05BADD02B96123E72D25 /* Portraits */,
+				B73E34C2C2F1A9AC8107B84B /* RegionGuideMaps */,
+				6A7D13AD18B87E75166BBA96 /* Walkthrough */,
+				DD642190C4EA073FD4DF6023 /* WeaponThumbnails */,
+				3998F81543B280C8BCAE4E0E /* Resources */,
+				4EA624D000D14B11517ACD1D /* Resources */,
+				C3852D66C041C971E547A34B /* Sources */,
+				59604BF5D1AF0D5C205F62F4 /* src */,
+				76B5637D7FEDD647A4551D42 /* Tests */,
+				FAF07B070F4CB33A07E57433 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C3852D66C041C971E547A34B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E120DF82C492E2BAEDE17B02 /* Article.swift */,
+				721B2EB6DC2F9C1422244325 /* Assets.xcassets */,
+				B4A6F10BEA3CD00C7ABA288D /* AtlasMap.swift */,
+				F6A4E39BDFCE720D01D6DCEE /* CareerProgress.swift */,
+				D031888E51EB67ABCB133020 /* Catalog.swift */,
+				CDC298E9B4B533ED361EF5CE /* EbookReference.swift */,
+				43A90227E9F5AD317BA43E89 /* EncounterSizes.swift */,
+				1098E097C7DF441AD99B80E9 /* FormationAcquisition.swift */,
+				4535D6D2087F3C7CA0FCFF5A /* GameBattleSnapshot.swift */,
+				AF69FAE6C7FCCF4D50F18D64 /* GameMaterialTracking.swift */,
+				A45EABCC72CC6ECDF7DAF9F3 /* GuildBookGuide.swift */,
+				52B044B0A24EDEF6EB5B61C2 /* GuildTaskSave.swift */,
+				299F409F4F90E30298CFBD65 /* LANSaveTransport.swift */,
+				B03AC5CFBD88FDABF8D37FFC /* LazyLists.swift */,
+				06577F0D0E71C8B89CD77AC0 /* LocalPartySave.swift */,
+				2A2194E76A23A3DB9AA2B040 /* MaterialProgress.swift */,
+				924E0B583D986B332E3DD63A /* PartyEditor.swift */,
+				5CB293AE10353C904B15C85C /* PartyFormationData.swift */,
+				F4E452A653C517A7BBF17C47 /* PartyNative.c */,
+				B85A8776F8DA2A8AF001D721 /* PartyNative.h */,
+				2F09F0F4EEA1326385468806 /* PartyPlanner.swift */,
+				4AD440A21BFC47C61A56C17E /* PrototypeStyle.swift */,
+				14E470D33C1F80822DDFB34B /* SaveEditorPage.swift */,
+				F083E299B0C12204EBA5C78F /* ShopDirectory.swift */,
+				3784718AF88DC858FAD5275C /* ShoppingListView.swift */,
+				62AD9623906C80678783E1AA /* ShoppingRoute.swift */,
+				4D7DFB83FA8CE95098D1358E /* SideQuestSave.swift */,
+				6E5CDAC1D6E54F0F799D2AB4 /* SkillLearning.swift */,
+				19B3B5E5F5BD661369E290A5 /* SkillLearningDetail.swift */,
+				13EA443B87EB799D288BD2E7 /* TeammateNeedsPage.swift */,
+				14EEBE437BEFA9AD8BE524BF /* TeammateSave.swift */,
+				6D6A0EC1330A5AD1CB564A5C /* TrainingPage.swift */,
+				C491724519BCAE26858A2EA7 /* WalkthroughContent.swift */,
+				BB5E473936AFC19F331B6A7A /* WalkthroughView.swift */,
+				799C3570E1FE3F5E15413115 /* WeaponDiagram.swift */,
+				DCD84392A4A416372B36B642 /* WeaponMaterialPlanner.swift */,
+				C8B0E6E0276DE81C6F924AC7 /* WikiApp.swift */,
+				4395E8AE9ACC1788C93F2B39 /* WikiDropdown.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		FAF07B070F4CB33A07E57433 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				08D02470758A38D2BBF8F39D /* RemnantWiki.app */,
+				2481EB1597864C36020BC679 /* RemnantWikiTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1504577F2C7DE27A52612835 /* RemnantWiki */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AFBC431F76B8921C77A722B6 /* Build configuration list for PBXNativeTarget "RemnantWiki" */;
+			buildPhases = (
+				868AF8BF2796CB4D0F718A11 /* Sources */,
+				27E6CBB279600F5E7BDB22DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RemnantWiki;
+			packageProductDependencies = (
+			);
+			productName = RemnantWiki;
+			productReference = 08D02470758A38D2BBF8F39D /* RemnantWiki.app */;
+			productType = "com.apple.product-type.application";
+		};
+		89ADBBCBAC8BC8529266876E /* RemnantWikiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33E141F575AF9C331226A8F0 /* Build configuration list for PBXNativeTarget "RemnantWikiTests" */;
+			buildPhases = (
+				6A859C54D3719AB3E5E74B2D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AEBC78880EFBD0C2A71E0BD5 /* PBXTargetDependency */,
+			);
+			name = RemnantWikiTests;
+			packageProductDependencies = (
+			);
+			productName = RemnantWikiTests;
+			productReference = 2481EB1597864C36020BC679 /* RemnantWikiTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		448DB6571351EAE7A0E112EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					89ADBBCBAC8BC8529266876E = {
+						TestTargetID = 1504577F2C7DE27A52612835;
+					};
+				};
+			};
+			buildConfigurationList = 3C54A1EE33A4996D585A7D28 /* Build configuration list for PBXProject "RemnantWiki" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BF5F173D839776EC7ECCA5F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FAF07B070F4CB33A07E57433 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1504577F2C7DE27A52612835 /* RemnantWiki */,
+				89ADBBCBAC8BC8529266876E /* RemnantWikiTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		27E6CBB279600F5E7BDB22DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD931126287BF008B5F20D34 /* Assets.xcassets in Resources */,
+				8C261DAA2545B0C529D40C14 /* Guide.sqlite in Resources */,
+				ED675C1737E6D65390754D80 /* GuildTaskRules.json in Resources */,
+				DC252343B97F2D11EC771B5C /* MonsterStrength.json in Resources */,
+				F3A47797E26B21275C8D2B0D /* Portraits in Resources */,
+				7581319ABBE13A086F3E1143 /* RegionGuideMaps in Resources */,
+				08EDCDB2721DC77863260E96 /* SaveCharacterNames.json in Resources */,
+				44ADFE47B68D34A01FF38216 /* Walkthrough in Resources */,
+				4D43968D466C9388A09ECFCB /* WeaponThumbnails in Resources */,
+				80A71B7C4F9C7C4E8027CE30 /* maps in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6A859C54D3719AB3E5E74B2D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12C5D8A1AA6FF1A7D825B1CD /* WikiTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		868AF8BF2796CB4D0F718A11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B9B02C6A4181C96EDD25BFA /* Article.swift in Sources */,
+				49498925D39152773828F692 /* AtlasMap.swift in Sources */,
+				0C481B685CFB6CD71E02F7AF /* CareerProgress.swift in Sources */,
+				1B0B8D27683C636C10534F95 /* Catalog.swift in Sources */,
+				8A0C4BB7175851FF9B139D61 /* EbookReference.swift in Sources */,
+				30C12AAA2ACA65B33A1C1369 /* EncounterSizes.swift in Sources */,
+				B82B5708785DD686BDA2B650 /* FormationAcquisition.swift in Sources */,
+				32C683464006A1166B481640 /* GameBattleSnapshot.swift in Sources */,
+				CBB3607FBE727B4DEF9AB73D /* GameMaterialTracking.swift in Sources */,
+				0ECC8E000945E409EB4B136D /* GuildBookGuide.swift in Sources */,
+				E2AF04978DE0A0DB2E232F17 /* GuildTaskSave.swift in Sources */,
+				1C2E3F7B03023DE45B51826F /* LANSaveTransport.swift in Sources */,
+				E0B16498A9A3F513D8C3F1C8 /* LazyLists.swift in Sources */,
+				D8CF58F427D3BFF1A725619D /* Library.swift in Sources */,
+				BF0701A3D9ADA59CAE34214B /* LocalPartySave.swift in Sources */,
+				6FB6ECB05441ADBBD779C538 /* MaterialProgress.swift in Sources */,
+				80244028CE0C7662EF210480 /* PartyEditor.swift in Sources */,
+				3EEF4D1F9CFAFAE11A842C94 /* PartyFormationData.swift in Sources */,
+				BD3BE01BB7799F235D6E9F3E /* PartyNative.c in Sources */,
+				F691DC4334287E455A7A75C5 /* PartyPlanner.swift in Sources */,
+				49D652628E2D685834B693CE /* PrototypeStyle.swift in Sources */,
+				5536F7452ABC369A94B06102 /* ReferenceCatalog.swift in Sources */,
+				3F3A8726D77ADA9BBE9DAB6A /* SaveEditorPage.swift in Sources */,
+				B41C52BAD4457289E1BC1963 /* ShopDirectory.swift in Sources */,
+				CA0931D8B33D166D7C8B72B0 /* ShoppingListView.swift in Sources */,
+				B971C99BC5102AF82567B3E2 /* ShoppingRoute.swift in Sources */,
+				D1053B150F07D21B4858A44A /* SideQuestSave.swift in Sources */,
+				ABB54C50E2671059F5F74276 /* SkillLearning.swift in Sources */,
+				C73DFE6520D395A81111C356 /* SkillLearningDetail.swift in Sources */,
+				31823B493B362F9F8EFCEB03 /* TeammateNeedsPage.swift in Sources */,
+				6998A41E401C9A4C26AC96B9 /* TeammateSave.swift in Sources */,
+				0BF5CABE5F12181375B6E108 /* TrainingPage.swift in Sources */,
+				FA768FD4D147F615FCB7CFF6 /* WalkthroughContent.swift in Sources */,
+				C085BC44B00193567F2830B9 /* WalkthroughView.swift in Sources */,
+				CA0DAF9FCEA70AE90C075858 /* WeaponDiagram.swift in Sources */,
+				63DBE700BE1FE2B408278158 /* WeaponMaterialPlanner.swift in Sources */,
+				A18730F76526A4078CFBAB2D /* WikiApp.swift in Sources */,
+				225E9CAFB512272AB4B67C56 /* WikiDropdown.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AEBC78880EFBD0C2A71E0BD5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1504577F2C7DE27A52612835 /* RemnantWiki */;
+			targetProxy = 2503385400CEEAABA54DD67A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1653E7BC5ABA5195CF71CAE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		22D0A1812A0D6E77994307F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 179;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/LANPrivacy.plist;
+				INFOPLIST_KEY_CFBundleDevelopmentRegion = "zh-Hans";
+				INFOPLIST_KEY_CFBundleDisplayName = "遗迹图鉴";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.RemnantWiki;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/PartyNative.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2A5845A87EF0304CE84BCA3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.RemnantWiki.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RemnantWiki;
+			};
+			name = Release;
+		};
+		75504A9C9DA85FA3621A23A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 179;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/LANPrivacy.plist;
+				INFOPLIST_KEY_CFBundleDevelopmentRegion = "zh-Hans";
+				INFOPLIST_KEY_CFBundleDisplayName = "遗迹图鉴";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.RemnantWiki;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/PartyNative.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		983ACF0C0D8AF58F7F2D9FF1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F3C00098AAB6A1495E455E2D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.RemnantWiki.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RemnantWiki;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		33E141F575AF9C331226A8F0 /* Build configuration list for PBXNativeTarget "RemnantWikiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3C00098AAB6A1495E455E2D /* Debug */,
+				2A5845A87EF0304CE84BCA3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3C54A1EE33A4996D585A7D28 /* Build configuration list for PBXProject "RemnantWiki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				983ACF0C0D8AF58F7F2D9FF1 /* Debug */,
+				1653E7BC5ABA5195CF71CAE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AFBC431F76B8921C77A722B6 /* Build configuration list for PBXNativeTarget "RemnantWiki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22D0A1812A0D6E77994307F3 /* Debug */,
+				75504A9C9DA85FA3621A23A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 448DB6571351EAE7A0E112EA /* Project object */;
+}

@@ -1,0 +1,2595 @@
+{
+  "schema_version": "1.0.0",
+  "chapters": [
+    {
+      "id": "help",
+      "title": "图鉴使用指南",
+      "stage_ids": [
+        "section-1",
+        "section-2",
+        "section-3"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "section-1",
+      "title": "找素材与规划路线",
+      "entry_refs": [
+        {
+          "type": "card",
+          "id": "howto-1"
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "查怪物与任务",
+      "entry_refs": [
+        {
+          "type": "card",
+          "id": "howto-2"
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "连接游戏与保护存档",
+      "entry_refs": [
+        {
+          "type": "card",
+          "id": "howto-3"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "howto-1",
+      "title": "找素材与规划路线",
+      "summary": "在首页搜索物品名称，先确定缺口，再看适合当前进度的来源。",
+      "steps": [
+        {
+          "id": "howto-1-1",
+          "order": 1,
+          "text": "从「素材反查」打开条目。怪物掉落、捕获分解和采集是不同的取得方式，先检查获取条件。"
+        },
+        {
+          "id": "howto-1-2",
+          "order": 2,
+          "text": "将需要的素材加入清单，按实际缺口调整数量。在武器派生页也可以直接查看强化所需的材料。"
+        },
+        {
+          "id": "howto-1-3",
+          "order": 3,
+          "text": "打开素材清单查看推荐路线。点位图标记相对位置，遇到分岔或封闭路段时请以游戏内地图为准。"
+        }
+      ],
+      "notes": [],
+      "asset_ids": [],
+      "related_quest_ids": []
+    },
+    {
+      "id": "howto-2",
+      "title": "查怪物与任务",
+      "summary": "按目标确认出现地点和支线进度。",
+      "steps": [
+        {
+          "id": "howto-2-1",
+          "order": 1,
+          "text": "遇到同名怪物时，先对照地点和配置编号。掉落相同的敌人有时会合并显示，刷新条件请按具体配置核对。"
+        },
+        {
+          "id": "howto-2-2",
+          "order": 2,
+          "text": "在「支线任务」按编号或名称查询接取地点、委托人和有记录的奖励。编号与配套 Mod 的任务手册对应。"
+        },
+        {
+          "id": "howto-2-3",
+          "order": 3,
+          "text": "需要反复查阅的条目可以收藏。材料和公会任务的完成情况应以自己的存档为准。"
+        }
+      ],
+      "notes": [],
+      "asset_ids": [],
+      "related_quest_ids": []
+    },
+    {
+      "id": "howto-3",
+      "title": "连接游戏与保护存档",
+      "summary": "图鉴可以独立浏览。选择游戏目录或配对后，才会显示个人进度。",
+      "steps": [
+        {
+          "id": "howto-3-1",
+          "order": 1,
+          "text": "同一台 iPhone 上使用时，在「我的」选择含有 save 的本机游戏目录。与 Mac 配对时，请只在可信网络中使用自己的配对码。"
+        },
+        {
+          "id": "howto-3-2",
+          "order": 2,
+          "text": "图鉴与游戏版本匹配后，可从怪物详情发送追踪。部分战斗会在后续回合增援敌人，列表会随同步更新。"
+        },
+        {
+          "id": "howto-3-3",
+          "order": 3,
+          "text": "调整编队可以先保存预设。需要改写存档时，请完全退出游戏，复制整个存档目录并确认备份可用。"
+        }
+      ],
+      "notes": [],
+      "asset_ids": [],
+      "related_quest_ids": []
+    }
+  ],
+  "quests": [
+    {
+      "id": "q001",
+      "number": 1,
+      "title": "一天的开始",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "神秘的女人"
+      },
+      "gold_reward": 100,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q002",
+      "number": 2,
+      "title": "佣兵鲍尔森",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "鲍尔森"
+      },
+      "gold_reward": 500,
+      "item_rewards": [],
+      "dependency_ids": [
+        "q001"
+      ],
+      "availability": {
+        "minimum_story": 1000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q003",
+      "number": 3,
+      "title": "小挖君",
+      "acceptance": {
+        "city": "塞拉帕雷斯",
+        "place": "兰博洛区的琥珀亭酒馆",
+        "npc": "手艺学徒"
+      },
+      "gold_reward": 1000,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 550
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q004",
+      "number": 4,
+      "title": "勇武与忠义",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "艾玛"
+      },
+      "gold_reward": 1500,
+      "item_rewards": [
+        {
+          "name": "马诺之虹",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1200,
+        "before_story": 5000,
+        "required_maps": [
+          "BTE"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q005",
+      "number": 5,
+      "title": "阿斯拉姆的巫女",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "中央广场",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "新鲜油",
+          "quantity": 3
+        },
+        {
+          "name": "羽虫之药酒",
+          "quantity": 3
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1200
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q006",
+      "number": 6,
+      "title": "阿斯拉姆的巫女",
+      "acceptance": {
+        "city": "塞拉帕雷斯",
+        "place": "格兰特大道",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "治疗叶",
+          "quantity": 7
+        },
+        {
+          "name": "放松药草",
+          "quantity": 7
+        }
+      ],
+      "dependency_ids": [
+        "q005"
+      ],
+      "availability": {
+        "minimum_story": 1200,
+        "required_maps": [
+          "BTE"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q007",
+      "number": 7,
+      "title": "贸易路线",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "野心勃勃的商人"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "加斯林铜",
+          "quantity": 6
+        },
+        {
+          "name": "铁矿石",
+          "quantity": 4
+        },
+        {
+          "name": "迦南合金",
+          "quantity": 2
+        },
+        {
+          "name": "粗糙的保卫石",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q008",
+      "number": 8,
+      "title": "魂一轮",
+      "acceptance": {
+        "city": "塞拉帕雷斯",
+        "place": "酒馆",
+        "npc": "拉贡"
+      },
+      "gold_reward": 5000,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 2700
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q009",
+      "number": 9,
+      "title": "梦中的玫瑰",
+      "acceptance": {
+        "city": "塞拉帕雷斯",
+        "place": "酒馆",
+        "npc": "巴隆-尼尔森"
+      },
+      "gold_reward": 1000,
+      "item_rewards": [
+        {
+          "name": "加斯林铜",
+          "quantity": 2
+        },
+        {
+          "name": "天线油",
+          "quantity": 3
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1200,
+        "required_maps": [
+          "BTE"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q010",
+      "number": 10,
+      "title": "当花开时",
+      "acceptance": {
+        "city": "塞拉帕雷斯",
+        "place": "酒馆",
+        "npc": "巴隆-尼尔森"
+      },
+      "gold_reward": 2000,
+      "item_rewards": [],
+      "dependency_ids": [
+        "q009"
+      ],
+      "availability": {
+        "minimum_story": 2600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q011",
+      "number": 11,
+      "title": "圣都艾利西昂的巫女",
+      "acceptance": {
+        "city": "圣都艾利西昂",
+        "place": "亨德勒区",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "墨托涅爆药",
+          "quantity": 4
+        },
+        {
+          "name": "光草",
+          "quantity": 4
+        }
+      ],
+      "dependency_ids": [
+        "q006"
+      ],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q012",
+      "number": 12,
+      "title": "一天工作之后…",
+      "acceptance": {
+        "city": "圣都艾利西昂",
+        "place": "酒馆",
+        "npc": "白索瓦尼人"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "珊之虹",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 2600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q013",
+      "number": 13,
+      "title": "密函",
+      "acceptance": {
+        "city": "圣都艾利西昂",
+        "place": "酒馆",
+        "npc": "阴暗的男人"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "翠绿玉",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q014",
+      "number": 14,
+      "title": "太古的血战",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "巴特罗萨的士兵"
+      },
+      "gold_reward": 20000,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q015",
+      "number": 15,
+      "title": "为爱敲响的钟声",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "时髦的男人"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "爱之天石",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q016",
+      "number": 16,
+      "title": "再见,我的爱",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "帕里斯"
+      },
+      "gold_reward": 3000,
+      "item_rewards": [
+        {
+          "name": "接合手镯",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q015"
+      ],
+      "availability": {
+        "minimum_story": 1600,
+        "required_maps": [
+          "GTN"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q017",
+      "number": 17,
+      "title": "寂静的灵魂",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "胆小的占卜师"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "灵之神石",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q015"
+      ],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q018",
+      "number": 18,
+      "title": "盛开的花朵,歌唱的小鸟",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "汉娜"
+      },
+      "gold_reward": 2000,
+      "item_rewards": [
+        {
+          "name": "伊斯之虹",
+          "quantity": null
+        },
+        {
+          "name": "雪片",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q015"
+      ],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q019",
+      "number": 19,
+      "title": "英雄",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "考古学家"
+      },
+      "gold_reward": 2500,
+      "item_rewards": [
+        {
+          "name": "决意的血判状",
+          "quantity": null
+        },
+        {
+          "name": "前锋之阵",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q017",
+        "q017"
+      ],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q020",
+      "number": 20,
+      "title": "千年的死斗",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "坚持阴谋论的疯子"
+      },
+      "gold_reward": 2000,
+      "item_rewards": [
+        {
+          "name": "粗糙这精灵石",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q018"
+      ],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q021",
+      "number": 21,
+      "title": "银鹰团:第一幕",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "卡德蒙"
+      },
+      "gold_reward": 3000,
+      "item_rewards": [
+        {
+          "name": "虚伪之刃",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q022",
+      "number": 22,
+      "title": "遗失碎片的瞌睡",
+      "acceptance": {
+        "city": "戈尔",
+        "place": "勇士之城",
+        "npc": "白雅玛人"
+      },
+      "gold_reward": 4000,
+      "item_rewards": [
+        {
+          "name": "伊恩之虹",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q023",
+      "number": 23,
+      "title": "决斗场",
+      "acceptance": {
+        "city": "戈尔",
+        "place": "酒馆",
+        "npc": "勃罗特"
+      },
+      "gold_reward": 3000,
+      "item_rewards": [
+        {
+          "name": "塔克之虹",
+          "quantity": null
+        },
+        {
+          "name": "初级改造之卷",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q024",
+      "number": 24,
+      "title": "过去之声",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "白克斯提人"
+      },
+      "gold_reward": 2500,
+      "item_rewards": [
+        {
+          "name": "第二旅团的图片",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q025",
+      "number": 25,
+      "title": "破裂的封印",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "梅尔菲娜的骑士"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "蓝苍玉",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q026",
+      "number": 26,
+      "title": "苦心积虑",
+      "acceptance": {
+        "city": "巴鲁克",
+        "place": "酒馆",
+        "npc": "鲁沙乌"
+      },
+      "gold_reward": 30000,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q027",
+      "number": 27,
+      "title": "失败的游戏",
+      "acceptance": {
+        "city": "巴鲁克",
+        "place": "酒馆",
+        "npc": "看起来不老实的人"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "维斯之虹",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q028",
+      "number": 28,
+      "title": "漂泊者",
+      "acceptance": {
+        "city": "罗约蒂亚",
+        "place": "酒馆",
+        "npc": "小孙女"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "怀斯之虹",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600,
+        "required_maps": [
+          "GTN"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q029",
+      "number": 29,
+      "title": "羁绊",
+      "acceptance": {
+        "city": "罗约蒂亚",
+        "place": "酒馆",
+        "npc": "西巴尔"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "马琳之虹",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600,
+        "required_maps": [
+          "MEL"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q030",
+      "number": 30,
+      "title": "深入深渊",
+      "acceptance": {
+        "city": "罗约蒂亚",
+        "place": "酒馆",
+        "npc": "罗约蒂亚的士兵"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "马诺里尔之虹",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q031",
+      "number": 31,
+      "title": "炎之乱",
+      "acceptance": {
+        "city": "罗约蒂亚",
+        "place": "酒馆",
+        "npc": "罗约蒂亚的士兵"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "沃斯普",
+          "quantity": null
+        },
+        {
+          "name": "塔克诗德",
+          "quantity": null
+        },
+        {
+          "name": "玛丽涅尔",
+          "quantity": null
+        },
+        {
+          "name": "匹瓦之虹",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q030"
+      ],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q032",
+      "number": 32,
+      "title": "龙城纳迦的巫女",
+      "acceptance": {
+        "city": "龙城纳迦",
+        "place": "夫鲁斯大道",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "伊奥斯之水",
+          "quantity": 6
+        },
+        {
+          "name": "铃铛种子",
+          "quantity": 3
+        },
+        {
+          "name": "幼芽",
+          "quantity": 3
+        }
+      ],
+      "dependency_ids": [
+        "q011"
+      ],
+      "availability": {
+        "minimum_story": 3200
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q033",
+      "number": 33,
+      "title": "星海的巫女",
+      "acceptance": {
+        "city": "龙城纳迦",
+        "place": "酒馆",
+        "npc": "星海祭之杖"
+      },
+      "gold_reward": 5000,
+      "item_rewards": [
+        {
+          "name": "投枪",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 3200,
+        "required_maps": [
+          "CPF",
+          "MEL"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q034",
+      "number": 34,
+      "title": "英知的余韵",
+      "acceptance": {
+        "city": "龙城纳迦",
+        "place": "酒馆",
+        "npc": "老土的女人-格兰尼斯"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "誓言的血判状",
+          "quantity": null
+        },
+        {
+          "name": "蝠翼之阵",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 3200,
+        "required_maps": [
+          "CPF"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q035",
+      "number": 35,
+      "title": "达里恩",
+      "acceptance": {
+        "city": "圣都艾利西昂",
+        "place": "酒馆",
+        "npc": "达里恩"
+      },
+      "gold_reward": 25,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 2700,
+        "required_maps": [
+          "CPF",
+          "MEL"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q036",
+      "number": 36,
+      "title": "消失的骑士",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "梅尔菲娜的骑士"
+      },
+      "gold_reward": 4800,
+      "item_rewards": [],
+      "dependency_ids": [
+        "q025"
+      ],
+      "availability": {
+        "minimum_story": 2700,
+        "required_maps": [
+          "CPF"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q037",
+      "number": 37,
+      "title": "情绪",
+      "acceptance": {
+        "city": "罗约蒂亚",
+        "place": "酒馆",
+        "npc": "拉弗斯"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "罗约蒂亚葡萄酒",
+          "quantity": null
+        },
+        {
+          "name": "知之神石",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 2700,
+        "required_maps": [
+          "CPF"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q038",
+      "number": 38,
+      "title": "戈尔的巫女",
+      "acceptance": {
+        "city": "戈尔",
+        "place": "勇士之城",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "翼之坠饰",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q032"
+      ],
+      "availability": {
+        "minimum_story": 3200
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q039",
+      "number": 39,
+      "title": "银鹰团:第二幕",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "卡德蒙"
+      },
+      "gold_reward": 8000,
+      "item_rewards": [
+        {
+          "name": "精致护腕",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q021"
+      ],
+      "availability": {
+        "minimum_story": 2700,
+        "required_maps": [
+          "CPF"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q040",
+      "number": 40,
+      "title": "复活的传说",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "梅尔菲娜的骑士"
+      },
+      "gold_reward": 20000,
+      "item_rewards": [
+        {
+          "name": "梅尔菲娜感谢信",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q036"
+      ],
+      "availability": {
+        "minimum_story": 2700,
+        "required_maps": [
+          "CPF"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q041",
+      "number": 41,
+      "title": "憎恶的尽头",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": null
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "欧菲莉亚的剑",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q040"
+      ],
+      "availability": {
+        "minimum_story": 2700
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q042",
+      "number": 42,
+      "title": "注定之人",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "认识艾米的老妇人"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "优质的圆盾",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q004"
+      ],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q043",
+      "number": 43,
+      "title": "凯特与拉贡",
+      "acceptance": {
+        "city": "塞拉帕雷斯",
+        "place": "酒馆",
+        "npc": "拉贡"
+      },
+      "gold_reward": 5000,
+      "item_rewards": [
+        {
+          "name": "赤结晶",
+          "quantity": 2
+        },
+        {
+          "name": "翠结晶",
+          "quantity": 2
+        }
+      ],
+      "dependency_ids": [
+        "q008"
+      ],
+      "availability": {
+        "minimum_story": 5000,
+        "required_maps": [
+          "VKL"
+        ],
+        "recruited_any": [
+          23
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q044",
+      "number": 44,
+      "title": "银鹰团:第三幕",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "卡德蒙"
+      },
+      "gold_reward": 30000,
+      "item_rewards": [
+        {
+          "name": "许愿硬币",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q039"
+      ],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q045",
+      "number": 45,
+      "title": "失忆",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "约根"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "层攻之阵",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 1600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q046",
+      "number": 46,
+      "title": "爱永不灭",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "夏洛特"
+      },
+      "gold_reward": 20000,
+      "item_rewards": [
+        {
+          "name": "粗糙的哥布林石",
+          "quantity": null
+        },
+        {
+          "name": "粗糙的美人鱼石",
+          "quantity": null
+        },
+        {
+          "name": "粗糙的矮妖石",
+          "quantity": null
+        },
+        {
+          "name": "粗糙的巨魔石",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q016"
+      ],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q047",
+      "number": 47,
+      "title": "沙漠的传说",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "酒馆",
+        "npc": "专模的男人"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "拘钩之阵",
+          "quantity": null
+        },
+        {
+          "name": "修炼改造之卷",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q015",
+        "q017",
+        "q034",
+        "q037"
+      ],
+      "availability": {
+        "minimum_story": 5000,
+        "recruited_any": [
+          24
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q048",
+      "number": 48,
+      "title": "成功者",
+      "acceptance": {
+        "city": "罗约地亚",
+        "place": "酒馆",
+        "npc": "艾兰"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "幻雾结界阵",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q049",
+      "number": 49,
+      "title": "害虫驱除",
+      "acceptance": {
+        "city": "巴鲁克",
+        "place": "酒馆",
+        "npc": "山鱼亭老板"
+      },
+      "gold_reward": 10000,
+      "item_rewards": [
+        {
+          "name": "羽虫的空壳",
+          "quantity": null
+        },
+        {
+          "name": "狂鞭之阵",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q050",
+      "number": 50,
+      "title": "奴隶贩子",
+      "acceptance": {
+        "city": "龙城纳迦",
+        "place": "酒馆",
+        "npc": "奥斯沃德"
+      },
+      "gold_reward": 5000,
+      "item_rewards": [
+        {
+          "name": "亚麻布腰带",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q051",
+      "number": 51,
+      "title": "星海祭",
+      "acceptance": {
+        "city": "龙城纳迦",
+        "place": "酒馆",
+        "npc": "星海祭之杖"
+      },
+      "gold_reward": 5000,
+      "item_rewards": [
+        {
+          "name": "青结晶",
+          "quantity": 2
+        },
+        {
+          "name": "白结晶",
+          "quantity": 2
+        }
+      ],
+      "dependency_ids": [
+        "q033"
+      ],
+      "availability": {
+        "minimum_story": 5100,
+        "required_maps": [
+          "FRN"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q052",
+      "number": 52,
+      "title": "助手见习1",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "科学家"
+      },
+      "gold_reward": 400,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q053",
+      "number": 53,
+      "title": "助手见习2",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "科学家"
+      },
+      "gold_reward": 800,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q054",
+      "number": 54,
+      "title": "助手见习3",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "科学家"
+      },
+      "gold_reward": 1600,
+      "item_rewards": [],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5000
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q055",
+      "number": 55,
+      "title": "马歇尔的石板",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "玛丽娜的信使"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "石板",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5100,
+        "required_maps": [
+          "FRN"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q056",
+      "number": 56,
+      "title": "UFO!?",
+      "acceptance": {
+        "city": "龙城纳迦",
+        "place": "酒馆",
+        "npc": "加戈"
+      },
+      "gold_reward": 10000,
+      "item_rewards": [
+        {
+          "name": "神圣金属",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q042"
+      ],
+      "availability": {
+        "minimum_story": 5000,
+        "recruited_any": [
+          10,
+          17,
+          514,
+          957,
+          1029
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q057",
+      "number": 57,
+      "title": "古道的追寻者",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "尤尼梵"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "紫晶玉",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5600,
+        "required_maps": [
+          "KDF"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q058",
+      "number": 58,
+      "title": "血腥爱丽丝",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "酒馆",
+        "npc": "诺拉"
+      },
+      "gold_reward": 12800,
+      "item_rewards": [
+        {
+          "name": "红宝石耳环",
+          "quantity": null
+        },
+        {
+          "name": "绿宝石耳环",
+          "quantity": null
+        },
+        {
+          "name": "蓝宝石耳环",
+          "quantity": null
+        },
+        {
+          "name": "象牙耳环",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5000,
+        "recruited_any": [
+          26
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q059",
+      "number": 59,
+      "title": "幻惑之门与冥胎之剑",
+      "acceptance": {
+        "city": "戈尔",
+        "place": "酒馆",
+        "npc": "戈尔城的信使"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "陷阱配方",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5600
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q060",
+      "number": 60,
+      "title": "堕落者",
+      "acceptance": {
+        "city": "巴鲁克",
+        "place": "酒馆",
+        "npc": "怀加尔"
+      },
+      "gold_reward": 250000,
+      "item_rewards": [
+        {
+          "name": "至高无上的气息",
+          "quantity": null
+        },
+        {
+          "name": "月长玉",
+          "quantity": null
+        },
+        {
+          "name": "神祖皇帝之石",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q026"
+      ],
+      "availability": {
+        "minimum_story": 5000,
+        "before_story": 6400,
+        "required_maps": [
+          "VKL"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q061",
+      "number": 61,
+      "title": "心",
+      "acceptance": {
+        "city": "塞拉帕雷斯",
+        "place": "酒馆",
+        "npc": "晴子"
+      },
+      "gold_reward": 7500,
+      "item_rewards": [
+        {
+          "name": "死之心",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q055"
+      ],
+      "availability": {
+        "minimum_story": 5000,
+        "required_maps": [
+          "VKL"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q062",
+      "number": 62,
+      "title": "恶汉与盲眼女孩",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "洛基"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "杀阵",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 5000,
+        "recruited_any": [
+          21
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q063",
+      "number": 63,
+      "title": "帝都的巫女",
+      "acceptance": {
+        "city": "帝都文登巴尔特",
+        "place": "格布拉街",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "幻骸之戒指",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q038"
+      ],
+      "availability": {
+        "minimum_story": 6400
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q064",
+      "number": 64,
+      "title": "巴特罗萨的巫女",
+      "acceptance": {
+        "city": "巴特罗萨",
+        "place": "商队庭院",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "朱神的护腕",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q063"
+      ],
+      "availability": {
+        "minimum_story": 6400
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q065",
+      "number": 65,
+      "title": "罗约地亚的巫女",
+      "acceptance": {
+        "city": "罗约地亚",
+        "place": "拜昂区",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "绯色金",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q064"
+      ],
+      "availability": {
+        "minimum_story": 6400
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q066",
+      "number": 66,
+      "title": "梅尔菲娜的巫女",
+      "acceptance": {
+        "city": "梅尔菲娜",
+        "place": "翠青广场",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "荣光之杖",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q065"
+      ],
+      "availability": {
+        "minimum_story": 6400
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q067",
+      "number": 67,
+      "title": "巴鲁克的巫女",
+      "acceptance": {
+        "city": "巴鲁克",
+        "place": "葛伦琴地区",
+        "npc": "穿法师服的女孩"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "黄橙玉",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [
+        "q066"
+      ],
+      "availability": {
+        "minimum_story": 6400
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q068",
+      "number": 68,
+      "title": "远方的承诺",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "达维的信使"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "瓦米隆的宝石",
+          "quantity": null
+        },
+        {
+          "name": "大魔之阵",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 6400,
+        "required_maps": [
+          "ERF"
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q069",
+      "number": 69,
+      "title": "历史的界限",
+      "acceptance": {
+        "city": "帝都文登巴尔特",
+        "place": "酒馆",
+        "npc": "格兰尼斯"
+      },
+      "gold_reward": null,
+      "item_rewards": [
+        {
+          "name": "蛇噬之阵",
+          "quantity": null
+        },
+        {
+          "name": "魔片配方",
+          "quantity": null
+        },
+        {
+          "name": "千刃暗影",
+          "quantity": null
+        },
+        {
+          "name": "源地之枪",
+          "quantity": null
+        },
+        {
+          "name": "矛头之阵",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 6400,
+        "required_maps": [
+          "ERF"
+        ],
+        "recruited_any": [
+          24
+        ]
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    },
+    {
+      "id": "q070",
+      "number": 70,
+      "title": "不会变的事",
+      "acceptance": {
+        "city": "阿斯拉姆",
+        "place": "酒馆",
+        "npc": "神秘的女人"
+      },
+      "gold_reward": 1000000,
+      "item_rewards": [
+        {
+          "name": "梦幻之封境",
+          "quantity": null
+        }
+      ],
+      "dependency_ids": [],
+      "availability": {
+        "minimum_story": 6400
+      },
+      "conditions": [],
+      "route_sequence": [],
+      "unlocks": [],
+      "notes": [],
+      "asset_ids": [],
+      "steps": [],
+      "timing_notes": [],
+      "decision_sequences": [],
+      "rewards_summary": "",
+      "additional_rewards": [],
+      "costs": []
+    }
+  ],
+  "assets": []
+}

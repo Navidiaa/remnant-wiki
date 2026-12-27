@@ -1,0 +1,68 @@
+name: RemnantWiki
+options:
+  deploymentTarget:
+    iOS: "26.0"
+targets:
+  RemnantWiki:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - path: Resources/SaveCharacterNames.json
+        buildPhase: resources
+      - path: Resources/GuildTaskRules.json
+        buildPhase: resources
+      - path: Resources/MonsterStrength.json
+        buildPhase: resources
+      - path: Resources/Walkthrough
+        type: folder
+        buildPhase: resources
+      - path: Resources/RegionGuideMaps
+        type: folder
+        buildPhase: resources
+      - path: Resources/Portraits
+        type: folder
+        buildPhase: resources
+      - path: Resources/WeaponThumbnails
+        type: folder
+        buildPhase: resources
+      - Shared/src/Library.swift
+      - Shared/src/ReferenceCatalog.swift
+      - path: Shared/Resources/Guide.sqlite
+        buildPhase: resources
+      - path: Shared/Resources/maps
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.RemnantWiki
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_CFBundleDevelopmentRegion: zh-Hans
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Resources/LANPrivacy.plist
+        INFOPLIST_KEY_CFBundleDisplayName: 遗迹图鉴
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        MARKETING_VERSION: 1.0
+        CURRENT_PROJECT_VERSION: 179
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/PartyNative.h
+        SWIFT_VERSION: "5.0"
+  RemnantWikiTests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: RemnantWiki
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.RemnantWiki.uitests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  RemnantWiki:
+    build:
+      targets:
+        RemnantWiki: all
+    test:
+      targets: [RemnantWikiTests]
